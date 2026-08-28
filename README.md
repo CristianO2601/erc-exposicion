@@ -9,7 +9,7 @@ Basada en **KDIGO 2024**, epidemiología oficial de México (INEGI/GBD) y GPC vi
 |---------|-------------|
 | `presentacion_erc.html` | **Presentación interactiva** — ábrela en cualquier navegador. Navegación: `←` `→`, `G` índice, `F` pantalla completa, swipe táctil |
 | `presentacion_erc_1080p.pdf` | PDF para imprimir/estudiar — **1 diapositiva = 1 página** exacto (1920×1080) |
-| `council/` | Evidence Council completo: dossier verificado + respuestas de los 3 agentes + veredicto del juez |
+| `council/` | Evidence Council completo: dossier verificado + entregas de los 3 agentes + trail crudo (esummary, abstracts, PDFs primarios de INEGI/GPC) |
 | `MAPA_SLIDES.md` | Blueprint: slide por slide con fuente y énfasis |
 | `MAESTRO_EXPOSICION.md` | Texto maestro de la exposición (guión + todas las fuentes) |
 | `referencias_cruzadas.md` | Mapa claim → fuente exacta (PMID/URL/guía) |

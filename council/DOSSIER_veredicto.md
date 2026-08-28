@@ -28,10 +28,16 @@ Todas las fuentes pivotantes fueron verificadas por el juez con `esummary`/`efet
 | Punto | Agente A decía | Fuente primaria dice | Resolución |
 |---|---|---|---|
 | Progresión rápida ≥5 mL/año atribuida a GPC IMSS-335 | Devil's/Expert asumían el umbral KDIGO | GPC usa <2 mL/año como meta de control | Deck cita ambos con su fuente correcta (metas GPC vs umbral KDIGO/ISN 2023) |
-| "Consenso MX de tamizaje" = PMID 33127436 | Expert lo etiquetó como consenso mexicano | Es la KDIGO Controversies Conference (Shlipak) | Atribución corregida; tamizaje anual respaldado con KDIGO 2024 + GPC IMSS-335 |
+| "Consenso MX de tamizaje" = PMID 33127436 | Expert lo etiquetó como consenso mexicano | Es la KDIGO Controversias Conference (Shlipak; con autoría mexicana: Madero) | Atribución corregida; tamizaje anual respaldado con KDIGO 2024 + GPC IMSS-335 |
 | HR de EMPA-KIDNEY | Riesgo de confusión por texto plano | 0.72 (0.64–0.82) verbatim del abstract | Confirmado en deck |
 
-## 3. Estándares de presentación aplicados (Pragmatist)
+## 2b. Hallazgos del Devil's Advocate integrados (post-verificación)
+
+- **Aviso oficial KDIGO**: hay actualización enfocada del Capítulo 3 en curso (SGLT2i, GLP-1 RA, antagonistas no esteroideos del MR en ERC sin diabetes) — publicada en kdigo.org/guidelines/ckd-evaluation-and-management/. Útil para responder "¿esto va a cambiar?" en el cuestionamiento.
+- **Herramienta oficial interactiva**: KDIGO Digital Heat Map — https://kdigo.org/heat-map/ (para practicar estadiaje; el heat map del deck replica la misma matriz).
+- **Cautelas declaradas por el agente** (respetadas en el deck): cifras de pacientes en diálisis/TRS en México NO verificadas (GBD reconoce que no hay registro consolidado) → el deck no las usa; "~1,200 nefrólogos certificados" del artículo AMPEC sin fecha de corte clara → omitido.
+
+## 3. Estándares de presentación aplicados (Pragmatista)
 
 - ~20 min ≈ ~20 slides (Naegle, PLoS 2021) → deck de 19.
 - 1 concepto/slide, ≤6 bullets, ≥1 visual, citas en footer (verificado visualmente slide por slide en Chromium + revisión con visión).
