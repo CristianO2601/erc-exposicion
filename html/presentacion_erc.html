@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enfermedad Renal Crónica — Equipo 5 · Nefrología Unidad 5</title>
+<style>
+:root{
+  --navy:#1F3A5F; --blue:#2E6DA4; --blue-light:#DCEAF7; --orange:#C96A1B; --orange-light:#FCEBD9;
+  --green:#1E8C5A; --green-light:#D9F2E5; --red:#B33A3A; --red-light:#F9E0DE;
+  --bg:#FFFFFF; --panel:#F7FAFD; --line:#D5DEE8; --text:#22303F; --muted:#5D6D7E;
+  --font:'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:var(--font);background:#E8EDF2;color:var(--text);overflow:hidden}
+#stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+#deck{width:1920px;height:1080px;position:relative;transform-origin:center center;
+  background:var(--bg);box-shadow:0 12px 48px rgba(31,58,95,.18);border-radius:6px}
+.slide{position:absolute;inset:0;display:none;flex-direction:column;background:var(--bg);overflow:hidden;border-radius:6px}
+.slide.active{display:flex}
+.slide-head{padding:36px 64px 24px;background:linear-gradient(90deg,var(--navy) 0%,var(--blue) 100%);color:#fff;flex:0 0 auto}
+.slide-head h2{font-size:52px;font-weight:700;line-height:1.15;letter-spacing:-.5px}
+.slide-head .kicker{font-size:22px;font-weight:600;text-transform:uppercase;letter-spacing:2.5px;opacity:.85;margin-bottom:6px}
+.slide-body{flex:1;padding:36px 64px;display:flex;flex-direction:column;gap:22px;min-height:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:26px;flex:1;min-height:0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;flex:1;min-height:0}
+.col{display:flex;flex-direction:column;gap:20px;min-height:0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px 28px;box-shadow:0 2px 10px rgba(31,58,95,.05)}
+.card h3{color:var(--navy);font-size:29px;font-weight:700;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid var(--blue)}
+.card ul{list-style:none}
+.card li{position:relative;padding-left:34px;margin-bottom:11px;font-size:24.5px;line-height:1.45}
+.card li::before{content:"▸";position:absolute;left:4px;color:var(--blue);font-weight:700}
+.card li b,.card li strong{color:var(--navy)}
+.hl{background:var(--blue-light);padding:1px 9px;border-radius:5px;font-weight:600}
+.alert{background:var(--red-light);border-left:6px solid var(--red);padding:13px 18px;border-radius:0 8px 8px 0;margin:10px 0;font-size:24px}
+.pearl{background:var(--orange-light);border-left:6px solid var(--orange);padding:13px 18px;border-radius:0 8px 8px 0;margin:10px 0;font-size:24px}
+.good{background:var(--green-light);border-left:6px solid var(--green);padding:13px 18px;border-radius:0 8px 8px 0;margin:10px 0;font-size:24px}
+table{width:100%;border-collapse:collapse;font-size:22.5px;margin-top:6px}
+th{background:var(--navy);color:#fff;font-weight:600;padding:11px 14px;text-align:left}
+td{padding:10px 14px;border-bottom:1px solid var(--line)}
+tr:nth-child(even) td{background:var(--panel)}
+.slide-foot{flex:0 0 auto;background:var(--panel);border-top:1px solid var(--line);padding:14px 64px;font-size:17px;color:var(--muted)}
+.slide-foot .cnum{font-family:Consolas,monospace}
+/* barra progreso */
+#progress{position:fixed;left:0;top:0;height:6px;background:linear-gradient(90deg,var(--blue),var(--green));z-index:50;transition:width .25s}
+/* nav */
+#nav{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:16px;
+  background:rgba(31,58,95,.94);padding:10px 22px;border-radius:40px;box-shadow:0 8px 30px rgba(0,0,0,.25);z-index:100}
+#nav button{background:transparent;border:2px solid #7FB3E0;color:#fff;width:46px;height:46px;border-radius:50%;
+  cursor:pointer;font-size:20px;display:flex;align-items:center;justify-content:center;transition:.15s}
+#nav button:hover:not(:disabled){background:var(--blue);transform:scale(1.06)}
+#nav button:disabled{opacity:.3;cursor:default;border-color:#8FA6BC}
+#counter{color:#fff;font-family:Consolas,monospace;font-size:19px;min-width:86px;text-align:center}
+#hint{position:fixed;bottom:24px;right:26px;color:#8AA0B5;font-size:13px;z-index:90;font-family:Consolas,monospace}
+/* overview */
+#overview{position:fixed;inset:0;background:rgba(232,237,242,.98);z-index:200;display:none;overflow-y:auto;padding:50px}
+#overview.open{display:block}
+#overview .ovgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1700px;margin:0 auto}
+.ovthumb{background:#fff;border:2px solid var(--line);border-radius:8px;cursor:pointer;padding:14px;min-height:120px;transition:.15s}
+.ovthumb:hover{border-color:var(--blue);transform:translateY(-3px)}
+.ovthumb.cur{border-color:var(--orange);box-shadow:0 4px 16px rgba(201,106,27,.25)}
+.ovthumb .n{font-family:Consolas,monospace;color:var(--blue);font-size:15px;font-weight:700}
+.ovthumb .t{font-size:17px;font-weight:600;color:var(--navy);margin-top:4px;line-height:1.3}
+/* animaciones entrada */
+.slide.active .anim{animation:up .45s ease both}
+.slide.active .anim:nth-child(2){animation-delay:.08s}
+.slide.active .anim:nth-child(3){animation-delay:.16s}
+.slide.active .anim:nth-child(4){animation-delay:.24s}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+/* heat map KDIGO (slide 8-9) */
+.hm{border-collapse:separate;border-spacing:5px;margin:0 auto;table-layout:fixed}
+.hm col.c-axl{width:44px}.hm col.c-g{width:250px}.hm col.c-cell{width:178px}
+.hm th{background:none !important;color:var(--navy);font-size:20px;padding:6px 8px;text-align:center}
+.hm .gname,.hm .aname{font-weight:700;font-size:22px}
+.hm .gdet,.hm .adet{font-size:15px;color:var(--muted);font-weight:400}
+.hm td.cell{width:172px;height:76px;border-radius:10px;border:3px solid;text-align:center;font-size:17.5px;font-weight:600;color:var(--text);background:#fff}
+.hm .axl{font-size:19px !important;letter-spacing:1px}
+.hm tr:nth-child(even) td.cell{background:#fff}
+/* timeline G1->G5 */
+.tl{display:flex;gap:10px;align-items:stretch;margin-top:10px}
+.tl .st{flex:1;border-radius:12px;padding:14px 10px;text-align:center;border:3px solid var(--blue);background:var(--panel)}
+.tl .st b{font-size:30px;display:block;color:var(--navy)}
+.tl .st span{font-size:16.5px;color:var(--muted)}
+/* flow / algoritmos */
+.flow{display:flex;gap:12px;align-items:stretch;margin-top:8px}
+.flow .fs{flex:1;background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:16px 14px;text-align:center}
+.flow .fs b{color:var(--navy);font-size:22px}
+.flow .fs p{font-size:18px;color:var(--text);margin-top:6px;line-height:1.35}
+.flow .arrow{align-self:center;font-size:32px;color:var(--blue);font-weight:700}
+@media print{
+  body{overflow:visible;background:#fff}
+  #stage{position:static;display:block}
+  #deck{width:auto;height:auto;transform:none !important;box-shadow:none}
+  .slide{position:relative;display:flex !important;width:1920px;height:1080px;page-break-after:always;border-radius:0;inset:auto}
+  #nav,#hint,#progress,#overview{display:none !important}
+  .slide.active .anim{animation:none}
+}
+@page{size:1920px 1080px;margin:0}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div id="stage"><div id="deck"><section class="slide active" id="s0"><header class="slide-head"><div class="kicker">Nefrología · Unidad 5 · 2º Parcial</div><h2>Enfermedad Renal Crónica</h2></header><div class="slide-body ">
+<div style="display:grid;grid-template-columns:1.15fr 1fr;gap:40px;flex:1;align-items:center">
+  <div class="card" style="display:flex;flex-direction:column;justify-content:center;gap:18px">
+    <div style="font-size:64px">🫘</div>
+    <h3 style="border:none;font-size:34px;margin:0">De la definición al freno de la progresión</h3>
+    <p style="font-size:26px;color:#5D6D7E">Definición · Factores de riesgo · Epidemiología · Clasificación KDIGO ·
+    Tamizaje · Complicaciones · Prevención · Freno a la progresión</p>
+    <div class="good" style="font-size:23px"><b>Basada en KDIGO 2024</b> + estadística oficial mexicana (INEGI 2023) — cada cifra con fuente verificada en la parte inferior de cada diapositiva.</div>
+  </div>
+  <div class="card" style="text-align:center;display:flex;flex-direction:column;justify-content:center;gap:10px">
+    <p style="font-size:24px;color:#5D6D7E">Equipo 5</p>
+    <p style="font-size:44px;font-weight:700;color:#1F3A5F;line-height:1.3">Kath · Mel · Fer · Cristian</p>
+    <p style="font-size:22px;color:#5D6D7E;margin-top:14px">Licenciatura en Medicina · 2026</p>
+  </div>
+</div>
+</div></section><section class="slide " id="s1"><header class="slide-head"><div class="kicker">Caso clínico — hilo conductor</div><h2>¿Ya es ERC? El caso de la Sra. M.</h2></header><div class="slide-body anim">
+<div class="grid2">
+  <div class="card">
+    <h3>Consulta de primer contacto</h3>
+    <ul>
+      <li><b>Mujer de 58 años</b> con <span class="hl">DM2 de 12 años</span> (A1c 8.2%) e <span class="hl">HTA de 9 años</span>.</li>
+      <li>Sin síntomas urinarios ni edemas. Consulta por "revisión de diabetes".</li>
+      <li>PA 148/86 mmHg · IMC 31 · sin otros hallazgos.</li>
+      <li>Laboratorio: creatinina 1.4 mg/dL → <b>TFGe 48</b> mL/min/1.73 m² (CKD-EPI 2021)</li>
+      <li><b>ACR = 450 mg/g</b> · glucosa 172 mg/dL · Hb 11.8 g/dL · K 4.6 mEq/L</li>
+    </ul>
+  </div>
+  <div class="col">
+    <div class="card">
+      <h3>Pregunta para ustedes</h3>
+      <ul>
+        <li>¿Esta paciente <b>tiene ERC</b> o solo "creatinina un poco alta"?</li>
+        <li>¿Qué más necesito saber antes de etiquetarla?</li>
+        <li>¿Qué riesgo tiene si no hago nada hoy?</li>
+      </ul>
+    </div>
+    <div class="pearl"><b>Teaser:</b> al final de la exposición la clasificamos, estratificamos su riesgo y decidimos su tratamiento — con las mismas herramientas que verán en el examen.</div>
+  </div>
+</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> Criterios: KDIGO 2024, Kidney Int 105(4S):S117-S314 — Levin et al., PMID 38519239</footer></section><section class="slide " id="s2"><header class="slide-head"><div class="kicker">Mapa de la unidad</div><h2>Hoja de ruta (8 temas del temario)</h2></header><div class="slide-body anim">
+<div class="flow" style="flex-wrap:wrap">
+  <div class="fs"><b>1 · Definición</b><p>KDIGO 2024: marcadores + ≥3 meses</p></div>
+  <div class="fs"><b>2 · Factores de riesgo</b><p>DM, HTA, CV, y más</p></div>
+  <div class="fs"><b>3 · Epidemiología</b><p>Global y México en cifras oficiales</p></div>
+  <div class="fs"><b>4 · Clasificación</b><p>Heat map CGA (G × A)</p></div>
+</div>
+<div class="flow" style="flex-wrap:wrap;margin-top:22px">
+  <div class="fs"><b>5 · Tamizaje</b><p>A quién, con qué, cuándo</p></div>
+  <div class="fs"><b>6 · Complicaciones</b><p>CV, anemia, MOC, K, acidosis</p></div>
+  <div class="fs"><b>7 · Prevención</b><p>Antes de que empiece</p></div>
+  <div class="fs"><b>8 · Frenar progresión</b><p>RAAi → SGLT2i → finerenona → metas</p></div>
+</div>
+<div class="pearl" style="margin-top:22px">⏱ ~20 min ≈ 20 diapositivas (regla de Naegle, <i>PLoS Comput Biol</i> 2021) · cerramos regresando al caso de la Sra. M.</div>
+</div></section><section class="slide " id="s3"><header class="slide-head"><div class="kicker">Tema 1 · Definición</div><h2>Definición KDIGO 2024</h2></header><div class="slide-body anim">
+<div class="card" style="border-left:8px solid #2E6DA4">
+  <h3>Definición textual (KDIGO 2024)</h3>
+  <p style="font-size:30px;line-height:1.5">«La ERC se define como <b>anormalidades de la estructura o función renal,
+  presentes por un mínimo de <span class="hl">3 meses</span></b>, con implicaciones para la salud.»</p>
+</div>
+<div class="grid2" style="margin-top:20px">
+  <div class="card">
+    <h3>Marcadores de daño (≥1)</h3>
+    <ul>
+      <li><b>Albuminuria</b>: ACR ≥30 mg/g (≥3 mg/mmol)</li>
+      <li>Alteraciones del <b>sedimento urinario</b></li>
+      <li>Alteraciones <b>electrolíticas</b> por tubulopatías</li>
+      <li>Anormalidades por <b>histología</b></li>
+      <li>Anormalidades por <b>imagen</b></li>
+      <li>Historia de <b>trasplante renal</b></li>
+    </ul>
+  </div>
+  <div class="col">
+    <div class="card">
+      <h3>+ Criterio de cronicidad</h3>
+      <ul>
+        <li><b>TFGe &lt;60</b> mL/min/1.73 m² por ≥3 meses</li>
+        <li>O CUALQUIER marcador de arriba ≥3 meses</li>
+      </ul>
+    </div>
+    <div class="alert"><b>Trampa de examen:</b> TFG 45 + duración de 1 mes = <u>NO</u> es ERC todavía — repetir a los ≥3 meses antes de etiquetar.</div>
+  </div>
+</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> KDIGO 2024 CKD Guideline, Kidney Int 105(4S):S117-S314 — verbatim S125 (PDF oficial en council/)</footer></section><section class="slide " id="s4"><header class="slide-head"><div class="kicker">Tema 3 · Epidemiología (1/2)</div><h2>ERC a nivel global</h2></header><div class="slide-body anim">
+<div class="grid3">
+  <div class="card" style="text-align:center">
+    <p style="font-size:64px;font-weight:800;color:#1F3A5F;margin:6px 0">700.5 M</p>
+    <p style="font-size:22px">personas con ERC en 2017<br>(prevalencia global <b>9.1%</b>, GBD)</p>
+  </div>
+  <div class="card" style="text-align:center">
+    <p style="font-size:64px;font-weight:800;color:#B33A3A;margin:6px 0">1.2 M</p>
+    <p style="font-size:22px">muertes por ERC al año<br>35.8 millones de DALYs</p>
+  </div>
+  <div class="card" style="text-align:center">
+    <p style="font-size:64px;font-weight:800;color:#C96A1B;margin:6px 0">&gt;850 M</p>
+    <p style="font-size:22px">con alguna enfermedad renal<br>(ASN/ERA/ISN 2021) — el doble que la diabetes (422M) y 20× el cáncer (42M)</p>
+  </div>
+</div>
+<div class="card" style="margin-top:20px">
+  <h3>La carga se concentra donde menos recursos hay</h3>
+  <ul>
+    <li>La mayor parte de la carga global se concentra en los <b>3 quintiles más pobres</b> de los países (KDIGO 2024, S121).</li>
+    <li>Mucho más mortalidad temprana que discapacidad: la ERC <b>se reconoce tarde</b> — de ahí el valor del tamizaje.</li>
+  </ul>
+</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> KDIGO 2024, S120-S121 (GBD 2017: 700.5M, 9.1%, 1.2M muertes) · ASN/ERA/ISN 2021: &gt;850M (citado en KDIGO 2024)</footer></section><section class="slide " id="s5"><header class="slide-head"><div class="kicker">Tema 3 · Epidemiología (2/2) — nuestro país</div><h2>México: una emergencia silenciosa</h2></header><div class="slide-body anim">
+<div class="grid3">
+  <div class="card" style="text-align:center;border-top:6px solid #B33A3A">
+    <p style="font-size:58px;font-weight:800;color:#B33A3A;margin:6px 0">15,929</p>
+    <p style="font-size:21.5px">defunciones por <b>insuficiencia renal</b> en 2023 (INEGI) — <b>10ª causa de muerte nacional</b>; entró al top-10 desde los 15 años</p>
+  </div>
+  <div class="card" style="text-align:center;border-top:6px solid #C96A1B">
+    <p style="font-size:58px;font-weight:800;color:#C96A1B;margin:6px 0">78.4%</p>
+    <p style="font-size:21.5px">de esas muertes fueron por insuficiencia renal <b>crónica</b> ≈ 12,500 muertes/año evitables con detección temprana</p>
+  </div>
+  <div class="card" style="text-align:center;border-top:6px solid #2E6DA4">
+    <p style="font-size:58px;font-weight:800;color:#2E6DA4;margin:6px 0">9,185</p>
+    <p style="font-size:21.5px">por 100,000 habitantes: <b>prevalencia estandarizada MX en GBD 2021</b> — carga sesgada a mortalidad prematura, no a discapacidad</p>
+  </div>
+</div>
+<div class="card" style="margin-top:20px">
+  <h3>Datos que definen el problema mexicano</h3>
+  <ul>
+    <li><b>1ª causa: nefropatía diabética</b> — la epidemia de DM2 satura la nefropatía (GBD-MX 2021).</li>
+    <li>Acceso limitado a terapia de reemplazo renal → <b>más mortalidad en estados con mayor pobreza</b> (GBD-MX 2021).</li>
+    <li>Existen formas <b>no tradicionales</b> (ERC de causas no diabéticas/hipertensivas clásicas; nefropatía mesoamericana en trabajadores agrícolas) — foco de investigación nacional.</li>
+  </ul>
+</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> INEGI EDR 2023, comunicado 661/24 (PDF oficial; 15,929 = 8,870 H + 7,059 M; 78.4% crónica) · GBD 2021-MX, Salud Publica Mex 2023 (SciELO S0016-38132023000600501): 9,184.9/100,000</footer></section><section class="slide " id="s6"><header class="slide-head"><div class="kicker">Tema 2 · Factores de riesgo</div><h2>Quién desarrolla ERC</h2></header><div class="slide-body anim">
+<div class="grid2">
+  <div class="card">
+    <h3>Riesgo susceptible (no modificables / estructurales)</h3>
+    <ul>
+      <li><b>Diabetes mellitus</b> (tipo 1 y 2) — el factor dominante en México</li>
+      <li><b>Hipertensión arterial</b></li>
+      <li><b>Enfermedad cardiovascular</b> previa</li>
+      <li><b>Historia familiar</b> de ERC</li>
+      <li>Edad avanzada · <b>bajo peso al nacer</b> (menos nefronas)</li>
+      <li>Ancestridad africana, hispana, asiática e indígena</li>
+      <li>Riñón único o <b>masa nefronal reducida</b> (bajo peso al nacer, nefrectomía)</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Exposiciones que aceleran el daño</h3>
+    <ul>
+      <li><b>Nefrotóxicos</b>: AINEs, contraste yodado, ciertos antibióticos</li>
+      <li><b>Proteinuria persistente</b> (es riesgo Y acelerador)</li>
+      <li>Tabaquismo · obesidad · dislipidemia</li>
+      <li>Obstrucción de la <b>vía urinaria</b> (reflujo, HPB, litiasis)</li>
+      <li>Infecciones recurrentes · litiasis</li>
+      <li>Deshidratación crónica / calor (ERC no tradicional)</li>
+    </ul>
+    <div class="pearl"><b>Pearl:</b> en consulta, la triada <b>DM2 + HTA + ACR alta</b> predice casi toda la ERC mexicana — tamízala.</div>
+  </div>
+</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> KDIGO 2024 S126-S130 · GPC IMSS-335 (Prevención, dx y tx de ERC) · StatPearls CKD (NBK442020)</footer></section><section class="slide " id="s7"><header class="slide-head"><div class="kicker">Tema 4 · Clasificación KDIGO</div><h2>Clasificación CGA: causa, TFG, albuminuria</h2></header><div class="slide-body anim"><table class="hm"><colgroup><col class="c-axl"><col class="c-g"><col class="c-cell"><col class="c-cell"><col class="c-cell"></colgroup><tr><th class="axl" rowspan="7" style="writing-mode:vertical-rl;transform:rotate(180deg);font-weight:700;color:#1F3A5F">TFG (mL/min/1.73 m²)</th><th></th><th class="aname">A1 <span class="adet"><30 mg/g · normal/leve ↑</span></th><th class="aname">A2 <span class="adet">30-299 mg/g · moderada ↑</span></th><th class="aname">A3 <span class="adet">≥300 mg/g · severa ↑</span></th></tr><tr><th class="gname">G1 <span class="adet">≥90 · normal/alta</span></th><td class="cell" style="background:#D9F2E5;border-color:#1E8C5A">sin ERC*</td><td class="cell" style="background:#FCF3CF;border-color:#C9A40B">moderado</td><td class="cell" style="background:#FDE5CC;border-color:#C96A1B">alto</td></tr><tr><th class="gname">G2 <span class="adet">60-89 · levemente ↓</span></th><td class="cell" style="background:#D9F2E5;border-color:#1E8C5A">sin ERC*</td><td class="cell" style="background:#FCF3CF;border-color:#C9A40B">moderado</td><td class="cell" style="background:#FDE5CC;border-color:#C96A1B">alto</td></tr><tr><th class="gname">G3a <span class="adet">45-59 · leve-mod ↓</span></th><td class="cell" style="background:#FCF3CF;border-color:#C9A40B">moderado</td><td class="cell" style="background:#FDE5CC;border-color:#C96A1B">alto</td><td class="cell" style="background:#F9D5D2;border-color:#B33A3A">muy alto</td></tr><tr><th class="gname">G3b <span class="adet">30-44 · mod-sev ↓</span></th><td class="cell" style="background:#FDE5CC;border-color:#C96A1B">alto</td><td class="cell" style="background:#F9D5D2;border-color:#B33A3A">muy alto</td><td class="cell" style="background:#F2B8B3;border-color:#8E2420">muy alto</td></tr><tr><th class="gname">G4 <span class="adet">15-29 · severa ↓</span></th><td class="cell" style="background:#F9D5D2;border-color:#B33A3A">muy alto</td><td class="cell" style="background:#F2B8B3;border-color:#8E2420">muy alto</td><td class="cell" style="background:#F2B8B3;border-color:#8E2420">muy alto</td></tr><tr><th class="gname">G5 <span class="adet"><15 · falla renal</span></th><td class="cell" style="background:#F2B8B3;border-color:#8E2420">muy alto</td><td class="cell" style="background:#F2B8B3;border-color:#8E2420">muy alto</td><td class="cell" style="background:#F2B8B3;border-color:#8E2420">muy alto</td></tr><tr><th></th><th colspan="3" style="color:#1F3A5F;font-weight:700">Albuminuria — ACR (mg/g)</th></tr></table>
+<div class="good" style="margin-top:14px"><b>Cómo leerlo:</b> el pronóstico empeora en diagonal (abajo-derecha). Categorías <b>G1-G2 solo son ERC si existe otro marcador</b> (p. ej. albuminuria). El color define intensidad de seguimiento y tratamiento.</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> KDIGO 2024 S125-S126, heat map oficial (verificado c/ PDF: G1-G5 × A1-A3) — *sin ERC si no hay otros marcadores</footer></section><section class="slide " id="s8"><header class="slide-head"><div class="kicker">Tema 4 · Clasificación aplicada</div><h2>Usar el heat map en 3 pasos</h2></header><div class="slide-body anim">
+<div class="flow">
+  <div class="fs"><b>Paso 1 · Causa (C)</b><p>¿Diabetes? ¿HTA? ¿Glomerulopatía? ¿Obstrucción? — determina tratamiento específico</p></div>
+  <div class="arrow">+</div>
+  <div class="fs"><b>Paso 2 · Categoría G</b><p>TFGe con CKD-EPI 2021 → G1…G5</p></div>
+  <div class="arrow">+</div>
+  <div class="fs"><b>Paso 3 · Categoría A</b><p>ACR en muestra matutina → A1…A3</p></div>
+  <div class="arrow">=</div>
+  <div class="fs" style="border-color:#2E6DA4;background:#DCEAF7"><b>CGA + riesgo</b><p>Se reporta p. ej.: «ERC por DM2, G3aA3, muy alto riesgo»</p></div>
+</div>
+<div class="grid3" style="margin-top:20px">
+  <div class="card"><h3 style="font-size:24px">TFG 85 · ACR 12</h3><p style="font-size:21px">G2A1 → sin ERC salvo otro marcador (ej. hematuria glomerular)</p></div>
+  <div class="card"><h3 style="font-size:24px">TFG 52 · ACR 45</h3><p style="font-size:21px">G3aA2 → riesgo <b>alto</b>: referir valorar, RAAi</p></div>
+  <div class="card"><h3 style="font-size:24px">TFG 28 · ACR 980</h3><p style="font-size:21px">G4A3 → riesgo <b>muy alto</b>: nefrología YA, preparar TRR</p></div>
+</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> Aplicación didáctica de KDIGO 2024 S125 (nomenclatura: causa + G + A)</footer></section><section class="slide " id="s9"><header class="slide-head"><div class="kicker">Tema 5 · Tamizaje</div><h2>Tamizaje: a quién, con qué, cuándo</h2></header><div class="slide-body anim">
+<div class="grid2">
+  <div class="card">
+    <h3>¿A quién tamizar?</h3>
+    <ul>
+      <li><b>Diabetes</b> (todos, anual desde el diagnóstico)</li>
+      <li><b>Hipertensión arterial</b></li>
+      <li>Enfermedad <b>cardiovascular</b> establecida</li>
+      <li><b>Historia familiar</b> de ERC avanzada</li>
+      <li>Edad ≥60 con factores · ancestridad de alto riesgo</li>
+      <li>Exposición a nefrotóxicos / riñón único</li>
+    </ul>
+  </div>
+  <div class="col">
+    <div class="card">
+      <h3>¿Con qué? — 2 pruebas, 1 método</h3>
+      <ul>
+        <li><b>TFGe</b> (creatinina sérica + CKD-EPI 2021)</li>
+        <li><b>ACR</b> en 1ª orina de la mañana <span class="hl">(mejor que tira reactiva: cuantifica)</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>¿Cuándo repetir?</h3>
+      <ul>
+        <li>Anual si hay DM/HTA u otro factor de riesgo</li>
+        <li>Si ACR ≥30 mg/g: <b>confirmar en 2 de 3 muestras</b> en 3-6 meses (ortostasis, ejercicio, infección lo alteran)</li>
+      </ul>
+    </div>
+    <div class="good"><b>CKD-EPI 2021 (Inker, NEJM 385:1737-49):</b> ya sin coeficiente de raza — más equidad, misma exactitud.</div>
+  </div>
+</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> KDIGO Controversies Conference (Shlipak, Kidney Int 2021;99:34-47, PMID 33845065): TFGe + ACR como pruebas iniciales · KDIGO 2024 S129-S131 (initial testing, PDF verificado) · GPC IMSS-335: evaluar función renal al menos 1 vez/año en riesgo</footer></section><section class="slide " id="s10"><header class="slide-head"><div class="kicker">Tema 5 · Cómo medir bien</div><h2>Errores que cuestan puntos (y pacientes)</h2></header><div class="slide-body anim">
+<div class="grid2">
+  <div class="card">
+    <h3>TFGe — trampas de la creatinina</h3>
+    <ul>
+      <li>CKD-EPI 2021 es la <b>ecuación inicial</b>; si el resultado cambiará una decisión, <b>confirmar con cistatina C</b></li>
+      <li><b>NO interpretable</b> en lesión renal aguda (la creatinina sube y baja día a día)</li>
+      <li>Cuidado con: <b>masa muscular extrema</b>, amputaciones, dieta carnina, embarazo</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>ACR — trampas de la muestra</h3>
+    <ul>
+      <li><b>Primera orina de la mañana</b> (evita sobreestimar por ortostasis)</li>
+      <li>No medir con infección urinaria, menstruación o ejercicio intenso reciente</li>
+      <li>ACR ≥30 mg/g → <b>confirmar en 2 de 3 muestras</b> en 3-6 meses = persistente</li>
+      <li>Sospecha de glomerulopatía no diabética con ACR bajo → considerar PCR</li>
+    </ul>
+  </div>
+</div>
+<div class="flow" style="margin-top:18px">
+  <div class="fs"><b>ACR ≥30 mg/g</b><p>1ª muestra positiva</p></div>
+  <div class="arrow">→</div>
+  <div class="fs"><b>Repetir 2 veces</b><p>en las siguientes 3-6 semanas</p></div>
+  <div class="arrow">→</div>
+  <div class="fs" style="background:#D9F2E5;border-color:#1E8C5A"><b>2 de 3 positivas</b><p>= albuminuria persistente → clasifica A2-A3</p></div>
+</div>
+<div class="pearl" style="margin-top:16px"><b>Pearl:</b> la tira reactiva positiva NO cuantifica — siempre solicita <b>ACR</b> con relación albumina/creatinina.</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> KDIGO 2024 S129-S131: confirmatory testing, ACR en primera micción, confirmar 2 de 3 (PDF verificado)</footer></section><section class="slide " id="s11"><header class="slide-head"><div class="kicker">Hilo conductor · Historia natural</div><h2>Cómo progresa (y cómo se detecta la progresión)</h2></header><div class="slide-body anim">
+<div class="tl">
+  <div class="st" style="border-color:#1E8C5A;background:#D9F2E5"><b>G1</b><span>TFG normal<br>sin síntomas</span></div>
+  <div class="st" style="border-color:#C9A40B;background:#FCF3CF"><b>G2</b><span>leve ↓<br>asintomático</span></div>
+  <div class="st" style="border-color:#C96A1B;background:#FDE5CC"><b>G3a-G3b</b><span>moderada<br>complicaciones inician</span></div>
+  <div class="st" style="border-color:#B33A3A;background:#F9D5D2"><b>G4</b><span>severa<br>preparar TRR</span></div>
+  <div class="st" style="border-color:#8E2420;background:#F2B8B3"><b>G5</b><span>falla renal<br>diálisis/trasplante</span></div>
+</div>
+<div class="grid2" style="margin-top:20px">
+  <div class="card">
+    <h3>¿Cuándo decimos que "progresa"?</h3>
+    <ul>
+      <li><b>Caída sostenida ≥5 mL/min/1.73 m² por año</b> = progresión rápida (KDIGO/ISN Policy Report 2023)</li>
+      <li>GPC IMSS-335 (metas): mantener caída <b>&lt;2 mL/min/año</b> = control óptimo</li>
+      <li>Cambio a una <b>categoría G peor</b> con ACR estable/mayor (KDIGO 2024)</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Aceleradores a preguntar en TODA consulta</h3>
+    <ul>
+      <li>Albuminuria persistente · PA y A1c descontroladas</li>
+      <li><b>AINEs de venta libre</b> (muy frecuente en México) · deshidratación</li>
+      <li>Infecciones y obstrucción urinaria</li>
+    </ul>
+  </div>
+</div>
+<div class="alert" style="margin-top:16px"><b>Clave del examen:</b> la ERC es mayormente <b>asintomática hasta G4-G5</b> — esperar síntomas = diagnosticar tarde. Ese es el argumento del tamizaje.</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> Metas GPC IMSS-335 (tabla): caída de TFG &lt;2 mL/min/año = control óptimo · KDIGO/ISN Policy Report 2023 + CKD nomenclature (Shlipak 2021): ≥5 mL/min/año = progresión rápida, FADIR DE RIESGO</footer></section><section class="slide " id="s12"><header class="slide-head"><div class="kicker">Tema 6 · Complicaciones (1/2)</div><h2>Cardiovascular y anemia</h2></header><div class="slide-body anim">
+<div class="grid2">
+  <div class="card" style="border-top:6px solid #B33A3A">
+    <h3>❤️ El corazón paga primero</h3>
+    <ul>
+      <li>En estadios tempranos, <b>morir de enfermedad CV es más probable</b> que llegar a diálisis (CKD-PC)</li>
+      <li>La ERC es <b>amplificadora de riesgo CV</b>: IC, IAM, ictus</li>
+      <li>Hipervolemia crónica → <b>hipertrofia VI e IC</b></li>
+      <li>La Albuminuria alta también daña el endotelio (aun con TFG normal)</li>
+    </ul>
+  </div>
+  <div class="card" style="border-top:6px solid #C96A1B">
+    <h3>🩸 Anemia renal (desde G3b)</h3>
+    <ul>
+      <li>El riñón enfermo produce <b>menos EPO</b> → anemia normocítica normocrómica</li>
+      <li><b>Paso 1: repletar hierro</b> (ferritina/TSAT) antes de estimulantes</li>
+      <li>Paso 2: <b>agentes estimulantes eritropoyéticos</b> (epoetina) o HIF-PHI (daprodustat, NEJM 2021)</li>
+      <li>Meta Hb ~<b>10-11.5 g/dL</b> — no normalizar (riesgo trombótico)</li>
+    </ul>
+  </div>
+</div>
+<div class="pearl" style="margin-top:16px"><b>Pearl:</b> en la Sra. M. (Hb 11.8) ya hay que registrar la serie roja — la anemia empeora la IC y acelera la progresión.</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> CKD-PC / early identification: Shlipak et al., Kidney Int 2021;99:34-47, PMID 33845065 · Manejo anemia: StatPearls CKD-Anemia (NBK499963) · KDIGO 2024 Ch.4</footer></section><section class="slide " id="s13"><header class="slide-head"><div class="kicker">Tema 6 · Complicaciones (2/2)</div><h2>Mineral-hueso, acidosis, potasio y volumen</h2></header><div class="slide-body anim">
+<div class="grid2">
+  <div class="card">
+    <h3>🦴 Enfermedad mineral ósea (MOC)</h3>
+    <ul>
+      <li>Fosfato ↑ · calcio ↓ · <b>PTH ↑</b> (HPT secundaria) → osteodistrofia</li>
+      <li>Restringir fosfato dietético → <b>quelantes</b> → vitamina D activa</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>🧪 Acidosis metabólica</h3>
+    <ul>
+      <li>HCO₃⁻ <22 mEq/L desde G3b-G4</li>
+      <li><b>Bicarbonato oral</b> para mantener ≥22 — la acidosis acelera pérdida muscular y progresión</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>⚡ Hiperkalemia</h3>
+    <ul>
+      <li>Limita el uso óptimo de RAAi/finerenona</li>
+      <li>Manejo: dieta, diuréticos, <b>quelantes de K⁺</b> (patiromer, SZC) para no suspender el neuroprotector</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>💧 Volumen y sodio</h3>
+    <ul>
+      <li>Restricción de <b>sal ~2 g Na/día</b> (≈5 g de sal de mesa)</li>
+      <li>Edema/hipervolemia → diuréticos de asa</li>
+    </ul>
+  </div>
+</div>
+<div class="alert" style="margin-top:16px"><b>Por qué importan:</b> ninguna da síntomas tempranos — se detectan con el <b>laboratorio programado</b>, no con la queja del paciente.</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> KDIGO 2024 Ch.4 (manejo de complicaciones; mantener HCO3 ≥22; S129-S150) · StatPearls CKD (NBK442020)</footer></section><section class="slide " id="s14"><header class="slide-head"><div class="kicker">Tema 7 · Prevención</div><h2>Prevenir antes de que exista (y de que avance)</h2></header><div class="slide-body anim">
+<div class="grid2">
+  <div class="card">
+    <h3>Prevención primaria — atacar las causas</h3>
+    <ul>
+      <li><b>Diabetes</b>: control glucémico individualizado (A1c ~7% en la mayoría)</li>
+      <li><b>HTA</b>: meta &lt;130/80 con medidas + fármacos</li>
+      <li><b>Estilo de vida</b>: peso, ejercicio 150 min/sem, suspensión de tabaco</li>
+      <li><b>Evitar nefrotóxicos</b>: AINEs, "remedios" no prescritos, contraste evitable</li>
+      <li>Hidratación normal — <b>no hay evidencia de sobre-hidratarse</b> para "limpiar el riñón"</li>
+    </ul>
+  </div>
+  <div class="col">
+    <div class="card">
+      <h3>Prevención secundaria — el tamizaje ES prevención</h3>
+      <ul>
+        <li>TFGe + ACR <b>anual</b> en todo paciente con DM/HTA (KDIGO 2024 + GPC IMSS-335: al menos 1 vez/año)</li>
+        <li>Detectar G2-G3 con A2 hoy = evitar G4-G5 con TRR en 10 años</li>
+      </ul>
+    </div>
+    <div class="good"><b>El argumento mexicano:</b> el 78.4% de las muertes renales 2023 fueron por insuficiencia renal <b>crónica</b> — es decir, hubo años para detectarla (INEGI).</div>
+  </div>
+</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> GPC IMSS-335 (prevención en atención primaria) · KDIGO 2024 Ch.3 (lifestyle: Na, peso, ejercicio)</footer></section><section class="slide " id="s15"><header class="slide-head"><div class="kicker">Tema 8 · Frenar la progresión — arsenal 2024</div><h2>4 ensayos que cambiaron la historia natural</h2></header><div class="slide-body anim">
+<table>
+  <tr><th>Intervención</th><th>Evidencia (HR, IC 95%)</th><th>Notas clave</th></tr>
+  <tr><td><b>IECA / ARA II</b><br>hasta dosis máxima tolerada</td><td>estándar neuroprotector desde hace &gt;20 años ↓ proteinuria</td><td>revisar K⁺ y creatinina en 2-4 semanas</td></tr>
+  <tr><td><b>SGLT2i</b><br>(dapagliflozina, empagliflozina)</td><td>DAPA-CKD <b>HR 0.61</b> (0.51-0.72) · EMPA-KIDNEY <b>HR 0.72</b> (0.64-0.82), n=6,609</td><td>beneficio <b>con y sin diabetes</b>; también ↓ hospitalización (HR 0.86)</td></tr>
+  <tr><td><b>Finerenona</b><br>(ns-MRA)</td><td>FIDELIO-DKD <b>HR 0.82</b> (0.73-0.93) · FIGARO-DKD (outcome CV) <b>HR 0.87</b> (0.76-0.98)</td><td>ERC + DM2; vigilar K⁺; ↓ hospitalización por IC (HR 0.71)</td></tr>
+  <tr><td><b>Metas y lavado</b></td><td>PA sistólica ~<b>120</b> (medición estandarizada) · A1c individualizada</td><td>suspender AINEs; ajustar dosis por TFG</td></tr>
+</table>
+<div class="grid2" style="margin-top:18px">
+  <div class="good"><b>Traducción (DAPA-CKD):</b> evento primario en 9.2% vs 14.5% (placebo) a 2.4 años = <b>reducción de riesgo relativo 39%</b>.</div>
+  <div class="alert"><b>NO combinar</b> IECA + ARA II (hiperkalemia/IRA — VA NEPHRON-D, Fried, NEJM 2013;369:1892-903). Los SGLT2i no sustituyen al RAAi: se SUMAN.</div>
+</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> DAPA-CKD: Heerspink, NEJM 2020;383:1436-1446 (PMID 32970396) · EMPA-KIDNEY: NEJM 2023;388:117-127 (PMID 36331190) · FIDELIO-DKD: Bakris, NEJM 2020;383:2219-2229 (PMID 33264825) · FIGARO-DKD: Pitt, NEJM 2021;385:2252-2263 (PMID 34449181) — HRs verificados con abstracts PubMed</footer></section><section class="slide " id="s16"><header class="slide-head"><div class="kicker">Tema 8 · Cierre del manejo</div><h2>Educar, monitorear y referir a tiempo</h2></header><div class="slide-body anim">
+<div class="grid2">
+  <div class="card">
+    <h3>Educación y autocuidado</h3>
+    <ul>
+      <li><b>Reglas de días enfermos</b>: con vómito/diarrea → suspender SGLT2i y diuréticos temporalmente</li>
+      <li>Adherencia farmacológica y plan de automonitoreo (PA, glucosa)</li>
+      <li><b>Vacunas</b>: hepatitis B (antes de diálisis), influenza anual, neumococo, COVID-19</li>
+    </ul>
+  </div>
+  <div class="card" style="border:2px solid #B33A3A">
+    <h3>🚩 Referir a nefrología SI…</h3>
+    <ul>
+      <li><b>TFGe &lt;30</b> (G4-G5)</li>
+      <li><b>ACR ≥300 mg/g</b> persistente (A3)</li>
+      <li>Progresión rápida sostenida (<b>≥5 mL/min/año</b>, KDIGO/ISN 2023)</li>
+      <li>Hematuria glomerular persistente o sospecha de glomerulopatía</li>
+      <li>HTA refractaria a ≥3 fármacos · ERC hereditaria</li>
+    </ul>
+  </div>
+</div>
+<div class="pearl" style="margin-top:16px"><b>El costo del referir tarde:</b> iniciar diálisis en emergencia, sin fístula previa y con peor supervivencia — "Timely referral to outpatient nephrology care slows progression and reduces treatment costs" (KDIGO 2024, evidencia citada en el propio capítulo 5).</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> Criterios de referido: GPC IMSS-335 + KDIGO 2024 Ch.5 (early referral: Shlipak, Kidney Int 99:34-47; timely referral retrasa progresión, PDF verificado)</footer></section><section class="slide " id="s17"><header class="slide-head"><div class="kicker">Cierre — regresamos al caso</div><h2>La Sra. M., clasificada y con plan</h2></header><div class="slide-body anim">
+<div class="grid2">
+  <div class="card" style="border-top:6px solid #8E2420">
+    <h3>Paso 1 · Clasificar</h3>
+    <ul>
+      <li><b>C</b>: nefropatía diabética (DM2 12 años)</li>
+      <li><b>G</b>: TFGe 48 → <b>G3a</b></li>
+      <li><b>A</b>: ACR 450 mg/g → <b>A3</b></li>
+      <li>Heat map: G3a × A3 = <b>riesgo MUY ALTO</b> 🟥</li>
+      <li>Y sí: cumple definición (2 marcadores + duración confirmada ≥3 meses)</li>
+    </ul>
+  </div>
+  <div class="card" style="border-top:6px solid #1E8C5A">
+    <h3>Paso 2 · Plan de hoy</h3>
+    <ul>
+      <li><b>Iniciar IECA</b> (o ARA II) + <b>SGLT2i</b></li>
+      <li>Metas: PA &lt;130 (ideal ~120 sistólica) · A1c individualizada</li>
+      <li>Estatina · revisar Hb/hierro · K⁺ y creatinina en 2-4 semanas</li>
+      <li>Educación (días enfermos, no AINEs) y vacunas</li>
+      <li><b>Referir a nefrología</b>: A3 + riesgo muy alto</li>
+    </ul>
+  </div>
+</div>
+<div class="pearl" style="margin-top:16px"><b>Mensaje final:</b> la misma consulta de "revisión de diabetes" que no detecta nada hoy es la que llena las estadísticas de INEGI; la que pide <b>TFGe + ACR</b> puede cambiar el final de esta historia.</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> Síntesis didáctica del equipo con KDIGO 2024 + ensayos citados en slides 4-17</footer></section><section class="slide " id="s18"><header class="slide-head"><div class="kicker">Conclusiones</div><h2>5 mensajes para llevarse (y para el examen)</h2></header><div class="slide-body anim">
+<div class="grid2">
+  <div class="card">
+    <h3>Lo esencial</h3>
+    <ul>
+      <li><b>1 · Definir</b> = marcador renal + <b>≥3 meses</b> (KDIGO 2024) — no "creatinina alta"</li>
+      <li><b>2 · Clasificar</b> en CGA y leer el <b>heat map</b>: el riesgo manda el seguimiento</li>
+      <li><b>3 · Tamizar</b> TFGe + ACR anual en DM/HTA — barato, alta ganancia</li>
+      <li><b>4 · México</b>: 15,929 muertes en 2023 (10ª causa), 78.4% crónicas — se detecta tarde</li>
+      <li><b>5 · Hoy sí se frena</b>: RAAi + SGLT2i + finerenona (HR 0.61-0.87) + metas</li>
+    </ul>
+  </div>
+  <div class="col">
+    <div class="card" style="text-align:center;display:flex;flex-direction:column;justify-content:center;gap:8px">
+      <p style="font-size:40px">🫘</p>
+      <p style="font-size:30px;font-weight:700;color:#1F3A5F">Gracias</p>
+      <p style="font-size:22px;color:#5D6D7E">Equipo 5 · Kath · Mel · Fer · Cristian</p>
+      <p style="font-size:19px;color:#5D6D7E">¿Preguntas?</p>
+    </div>
+    <div class="good"><b>Extra para repaso:</b> este deck, su dossier de evidencia y las referencias verificadas están en el repo del curso.</div>
+  </div>
+</div>
+</div><footer class="slide-foot"><span class="cnum">[1]</span> Fuentes completas: KDIGO 2024 (Levin, PMID 38519239) · INEGI EDR 2023 · GBD 2021-MX · DAPA-CKD 32970396 · EMPA-KIDNEY 36331190 · FIDELIO 33264825 · FIGARO 34449181 · CKD-EPI 2021: Inker 34554658 · GPC IMSS-335 · Naegle PLoS 2021</footer></section></div></div>
+<div id="overview"><div class="ovgrid"><div class="ovthumb cur" data-i="0"><div class="n">01</div><div class="t">Enfermedad Renal Crónica</div></div><div class="ovthumb" data-i="1"><div class="n">02</div><div class="t">¿Ya es ERC? El caso de la Sra. M.</div></div><div class="ovthumb" data-i="2"><div class="n">03</div><div class="t">Hoja de ruta (8 temas del temario)</div></div><div class="ovthumb" data-i="3"><div class="n">04</div><div class="t">Definición KDIGO 2024</div></div><div class="ovthumb" data-i="4"><div class="n">05</div><div class="t">ERC a nivel global</div></div><div class="ovthumb" data-i="5"><div class="n">06</div><div class="t">México: una emergencia silenciosa</div></div><div class="ovthumb" data-i="6"><div class="n">07</div><div class="t">Quién desarrolla ERC</div></div><div class="ovthumb" data-i="7"><div class="n">08</div><div class="t">Clasificación CGA: causa, TFG, albuminuria</div></div><div class="ovthumb" data-i="8"><div class="n">09</div><div class="t">Usar el heat map en 3 pasos</div></div><div class="ovthumb" data-i="9"><div class="n">10</div><div class="t">Tamizaje: a quién, con qué, cuándo</div></div><div class="ovthumb" data-i="10"><div class="n">11</div><div class="t">Errores que cuestan puntos (y pacientes)</div></div><div class="ovthumb" data-i="11"><div class="n">12</div><div class="t">Cómo progresa (y cómo se detecta la progresión)</div></div><div class="ovthumb" data-i="12"><div class="n">13</div><div class="t">Cardiovascular y anemia</div></div><div class="ovthumb" data-i="13"><div class="n">14</div><div class="t">Mineral-hueso, acidosis, potasio y volumen</div></div><div class="ovthumb" data-i="14"><div class="n">15</div><div class="t">Prevenir antes de que exista (y de que avance)</div></div><div class="ovthumb" data-i="15"><div class="n">16</div><div class="t">4 ensayos que cambiaron la historia natural</div></div><div class="ovthumb" data-i="16"><div class="n">17</div><div class="t">Educar, monitorear y referir a tiempo</div></div><div class="ovthumb" data-i="17"><div class="n">18</div><div class="t">La Sra. M., clasificada y con plan</div></div><div class="ovthumb" data-i="18"><div class="n">19</div><div class="t">5 mensajes para llevarse (y para el examen)</div></div></div></div>
+<nav id="nav">
+  <button id="prevB" aria-label="Anterior">‹</button>
+  <span id="counter">1 / 19</span>
+  <button id="nextB" aria-label="Siguiente">›</button>
+</nav>
+<div id="hint">← → navegar · G índice · F pantalla completa · 1-9 salto rápido</div>
+<script>
+const N=19;
+const slides=[...document.querySelectorAll('.slide')];
+let cur=0;
+function fit(){const s=Math.min(innerWidth/1920,innerHeight/1080)*0.965;document.getElementById('deck').style.transform=`scale(${s})`;}
+addEventListener('resize',fit);fit();
+function go(n){if(n<0||n>=N)return;slides[cur].classList.remove('active');cur=n;slides[cur].classList.add('active');
+  document.getElementById('counter').textContent=`${cur+1} / ${N}`;
+  document.getElementById('progress').style.width=((cur+1)/N*100)+'%';
+  document.getElementById('prevB').disabled=cur===0;document.getElementById('nextB').disabled=cur===N-1;
+  location.hash=cur+1;}
+document.getElementById('prevB').onclick=()=>go(cur-1);
+document.getElementById('nextB').onclick=()=>go(cur+1);
+addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight'||e.key===' '||e.key==='PageDown'){e.preventDefault();go(cur+1);}
+  else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(cur-1);}
+  else if(e.key==='Home'){go(0);} else if(e.key==='End'){go(N-1);}
+  else if(e.key.toLowerCase()==='g'){document.getElementById('overview').classList.toggle('open');}
+  else if(e.key.toLowerCase()==='f'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();}
+  else if(/^[1-9]$/.test(e.key)){const t=Math.min(N-1,Math.floor((+e.key-1)/9*N));go(t);}
+  else if(e.key==='Escape'){document.getElementById('overview').classList.remove('open');}
+});
+let tx=0;
+addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
+addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>60)go(cur+(dx<0?1:-1));},{passive:true});
+document.querySelectorAll('.ovthumb').forEach(t=>t.onclick=()=>{go(+t.dataset.i);document.getElementById('overview').classList.remove('open');});
+go(parseInt(location.hash.slice(1))-1||0);
+</script>
+</body>
+</html>

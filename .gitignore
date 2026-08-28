@@ -1,0 +1,11 @@
+# QA / artefactos locales (no publicar)
+pdf/slides_png/
+pdf/montage_*.png
+pdf/checkpoint_*.png
+pdf/test_pipeline.pdf
+html/mock_data.py
+html/presentacion_erc.html.orig
+
+# Copyright de terceros: la guía completa KDIGO 2024 (Elsevier) NO se republica.
+# Enlace oficial: https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf
+council/KDIGO2024_full.pdf

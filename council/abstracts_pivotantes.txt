@@ -1,0 +1,949 @@
+1. N Engl J Med. 2020 Oct 8;383(15):1436-1446. doi: 10.1056/NEJMoa2024816. Epub 
+2020 Sep 24.
+
+Dapagliflozin in Patients with Chronic Kidney Disease.
+
+Heerspink HJL(1), Stefánsson BV(1), Correa-Rotter R(1), Chertow GM(1), Greene 
+T(1), Hou FF(1), Mann JFE(1), McMurray JJV(1), Lindberg M(1), Rossing P(1), 
+Sjöström CD(1), Toto RD(1), Langkilde AM(1), Wheeler DC(1); DAPA-CKD Trial 
+Committees and Investigators.
+
+Collaborators: Heerspink HJL, Wheeler DC, Chertow G, Correa-Rotter R, Greene T, 
+Hou FF, McMurray J, Rossing P, Toto R, Stefansson B, Langkilde AM, Maffei LE, 
+Raffaele P, Solis SE, Arias CA, Aizenberg D, Luquez C, Zaidman C, Cluigt N, 
+Mayer M, Alvarisqueta A, Wassermann A, Maldonado R, Bittar J, Maurich M, Gaite 
+LE, Garcia N, Sivak L, Ramallo PO, Santos JC, Garcia Duran R, Oddino JA, Maranon 
+A, Maia LN, Avila DD, Barros EJG, Vidotti MH, Panarotto D, Noronha IDL, Turatti 
+LAA, Deboni L, Canziani ME, Riella MC, Bacci MR, Paschoalin RP, Franco RJ, 
+Goldani JC, St-Amour E, Steele AW, Goldenberg R, Pandeya S, Bajaj H, Cherney D, 
+Kaiser SM, Conway JR, Chow SS, Bailey G, Lafrance J, Winterstein J, Cournoyer S, 
+Gaudet D, Madore F, Houlden RL, Dowell A, Langlois M, Muirhead N, Khandwala H, 
+Levin A, Hou F, Xue Y, Zuo L, Hao C, Ni Z, Xing C, Chen N, Dong Y, Zhou R, Xiao 
+X, Zou Y, Wang C, Liu B, Chen Q, Lin M, Luo Q, Zhang D, Wang J, Chen M, Wang X, 
+Zhong A, Dong J, Zhu C, Yan T, Luo P, Ren Y, Pai P, Li D, Zhang R, Zhang J, Xu 
+M, Zhuang Y, Kong Y, Yao X, Peng X, Persson FI, Hansen TK, Borg R, Pedersen 
+Bjergaard U, Hansen D, Hornum M, Haller H, Klausmann G, Tschope D, Kruger T, 
+Gross P, Hugo C, Obermuller N, Rose L, Mertens P, Zeller-Stefan H, Fritsche A, 
+Renders L, Muller J, Budde K, Schroppel B, Wittmann I, Voros P, Dudas M, Tabak 
+GA, Kirschner R, Letoha A, Belklinika I, Balku I, Hermanyi Z, Zakar G, Mezei I, 
+Nagy GG, Lippai J, Nemeth A, Khullar D, Gowdaiah PK, Fernando Mervin E, Rao VA, 
+Dewan D, Goplani K, Maddi VSK, Vyawahare MS, Pulichikkat RK, Pandey R, Sonkar 
+SK, Gupta VK, Agarwal S, Asirvatham AJ, Ignatius A, Chaubey S, Melemadathil S, 
+Alva H, Kadam Y, Shimizu H, Sueyoshi A, Takeoka H, Abe Y, Imai T, Onishi Y, 
+Fujita Y, Tokita Y, Oura M, Makita Y, Idogaki A, Koyama R, Kikuchi H, Kashihara 
+N, Hayashi T, Ando Y, Tanaka T, Shimizu M, Hidaka S, Gohda T, Tamura K, Abe M, 
+Kamijo Y, Imasawa T, Takahashi Y, Nakayama M, Tomita M, Hirano F, Fukushima Y, 
+Kiyosue A, Kurioka S, Imai E, Kitagawa K, Waki M, Wada J, Uehara K, Iwatani H, 
+Ota K, Shibazaki S, Katayama K, Narita I, Iinuma M, Matsueda S, Sasaki S, 
+Yokochi A, Tsukamoto T, Yoshimura T, Kang S, Lee S, Lim CS, Chin H, Joo KW, Han 
+SY, Chang TI, Park S, Park H, Park CW, Han BG, Cha DR, Yoon SA, Kim W, Kim SW, 
+Ryu D, Correa Rotter R, Irizar Santana SS, Hernandez Llamas G, Valdez Ortiz R, 
+Secchi Nicolas NC, Gonzalez Galvez G, Lazcano Soto JR, Bochicchio Riccardelli T, 
+Bayram Llamas EA, Ramos Ibarra DR, Melo MGS, Gonzalez Gonzalez JG, Sanchez 
+Mijangos JH, Madero Robalo M, Garcia Castillo A, Manrique HA, Farfan JC, Vargas 
+R, Valdivia A, Dextre A, Escudero E, Calderon Ticona JR, Gonzales L, Villena J, 
+Leon L, Molina G, Saavedra A, Garrido E, Arbanil H, Vargas Marquez S, Rodriguez 
+J, Isidto R, Villaflor AJ, Gumba MA, Tirador L, Comia RS, Sy RA, Guanzon MLVV, 
+Aquitania G, De Asis NC, Silva AA, Romero CM, Lim ME, Danguilan RA, Nowicki M, 
+Rudzki H, Landa K, Kucharczyk-Bauman I, Gogola-Migdal B, Golski M, Olech-Cudzik 
+A, Stompor T, Szczepanik T, Miklaszewicz B, Sciborski R, Kuzniewski M, 
+Ciechanowski K, Wronska D, Klatko W, Mazur S, Popenda G, Myslicki M, Bolieva LZ, 
+Berns S, Galyavich A, Abissova T, Karpova I, Platonov D, Koziolova N, Kvitkova 
+L, Nilk R, Medina T, Rebrov A, Rossovskaya M, Sinitsina I, Vishneva E, 
+Zagidullin N, Novikova T, Krasnopeeva N, Magnitskaya O, Antropenko N, Batiushin 
+M, Escudero Quesada V, Barrios Barrea C, Espinel Garauz E, Cruzado Garrit JM, 
+Llobregat H, Morales Portillo C, Gorriz Teruel JL, Cigarran Guldris S, Praga 
+Terente M, Robles Perez-Monteoliva NR, Infanta Cristina H, Tinahones Madueno FJ, 
+Soto Gonzalez A, Diaz Rodriguez C, Furuland H, Saeed A, Dreja K, Spaak J, 
+Bruchfeld A, Kolesnyk M, Levchenko O, Pyvovarova N, Stus V, Doretskyy V, 
+Korobova N, Horoshko O, Katerenchuk I, Mostovoy YM, Orynchak M, Legun O, Dudar 
+I, Bilchenko O, Andreychyn S, Levchenko A, Zub L, Tereshchenko N, Topchii I, 
+Ostapenko T, Bezuglova S, Kopytsya M, Turenko O, Mark P, Barratt J, Bhandari S, 
+Fraser D, Kalra P, Kon SP, Mccafferty K, Mikhail A, Alvarado OP, Anderson R, 
+Andrawis NS, Arif A, Benjamin SA, Bueso G, Busch RS, Carr KW, Crawford P, Daboul 
+N, De La Calle GM, Delgado B, Earl J, El-Shahawy MA, Graf RJ, Greenwood G, 
+Guevara A, Wendland EM, Mayfield RK, Montero M, Morin DJ, Narayan P, Numrungroad 
+V, Reddy AC, Reddy R, Samson MB, Trejo R, Butcher MB, K Wise J, Zemel LR, 
+Raikhel M, Weinstein D, Hernandez P, Wynne A, Khan BV, Sterba GA, Jamal A, Ross 
+D, Rovner SF, Tan A, Ovalle F, Patel RJ, Talano J, Patel DR, Burgner A, Aslam N, 
+Elliott M, Goral S, Jovanovich A, Manley JA, Umanath K, Waguespack D, Weiner D, 
+Yu M, Schneider L, Jalal D, Le T, Nguyen N, Nguyen H, Nguyen D, Nguyen V, Do T, 
+Chu P, Ta D, Tran N, Nguyen D, Pham B.
+
+Author information:
+(1)From the Department Clinical Pharmacy and Pharmacology, University of 
+Groningen, University Medical Center Groningen, Groningen, the Netherlands 
+(H.J.L.H.); the George Institute for Global Health, Sydney (H.J.L.H., D.C.W.); 
+Late-Stage Development, Cardiovascular, Renal, and Metabolism, 
+BioPharmaceuticals R&D, AstraZeneca, Gothenburg, Sweden (B.V.S., M.L., C.D.S., 
+A.-M.L.); the National Medical Science and Nutrition Institute Salvador Zubirán, 
+Mexico City (R.C.-R.); the Departments of Medicine and Epidemiology and 
+Population Health, Stanford University School of Medicine, Stanford, CA 
+(G.M.C.); the Study Design and Biostatistics Center, University of Utah Health 
+Sciences, Salt Lake City (T.G.); the Division of Nephrology, Nanfang Hospital, 
+Southern Medical University, National Clinical Research Center for Kidney 
+Disease, Guangzhou, China (F.-F.H.); KfH Kidney Center, Munich, and Department 
+of Medicine 4, University of Erlangen-Nuremberg, Erlangen - both in Germany 
+(J.F.E.M.); the Institute of Cardiovascular and Medical Sciences, University of 
+Glasgow, Glasgow (J.J.V.M.), and the Department of Renal Medicine, University 
+College London, London (D.C.W.) - both in the United Kingdom; Steno Diabetes 
+Center Copenhagen, Gentofte, and the Department of Clinical Medicine, University 
+of Copenhagen, Copenhagen - both in Denmark (P.R.); and the Department of 
+Internal Medicine, UT Southwestern Medical Center, Dallas (R.D.T.).
+
+Comment in
+    Kidney Int. 2020 Dec;98(6):1387-1389. doi: 10.1016/j.kint.2020.10.002.
+    Nat Rev Nephrol. 2021 Apr;17(4):223-224. doi: 10.1038/s41581-020-00373-4.
+    N Engl J Med. 2021 Jan 28;384(4):388-389. doi: 10.1056/NEJMc2032809.
+    N Engl J Med. 2021 Jan 28;384(4):389. doi: 10.1056/NEJMc2032809.
+    Ann Intern Med. 2021 Feb;174(2):JC20. doi: 10.7326/ACPJ202102160-020.
+    MMW Fortschr Med. 2023 Mar;165(4):66. doi: 10.1007/s15006-023-2422-1.
+
+BACKGROUND: Patients with chronic kidney disease have a high risk of adverse 
+kidney and cardiovascular outcomes. The effect of dapagliflozin in patients with 
+chronic kidney disease, with or without type 2 diabetes, is not known.
+METHODS: We randomly assigned 4304 participants with an estimated glomerular 
+filtration rate (GFR) of 25 to 75 ml per minute per 1.73 m2 of body-surface area 
+and a urinary albumin-to-creatinine ratio (with albumin measured in milligrams 
+and creatinine measured in grams) of 200 to 5000 to receive dapagliflozin (10 mg 
+once daily) or placebo. The primary outcome was a composite of a sustained 
+decline in the estimated GFR of at least 50%, end-stage kidney disease, or death 
+from renal or cardiovascular causes.
+RESULTS: The independent data monitoring committee recommended stopping the 
+trial because of efficacy. Over a median of 2.4 years, a primary outcome event 
+occurred in 197 of 2152 participants (9.2%) in the dapagliflozin group and 312 
+of 2152 participants (14.5%) in the placebo group (hazard ratio, 0.61; 95% 
+confidence interval [CI], 0.51 to 0.72; P<0.001; number needed to treat to 
+prevent one primary outcome event, 19 [95% CI, 15 to 27]). The hazard ratio for 
+the composite of a sustained decline in the estimated GFR of at least 50%, 
+end-stage kidney disease, or death from renal causes was 0.56 (95% CI, 0.45 to 
+0.68; P<0.001), and the hazard ratio for the composite of death from 
+cardiovascular causes or hospitalization for heart failure was 0.71 (95% CI, 
+0.55 to 0.92; P = 0.009). Death occurred in 101 participants (4.7%) in the 
+dapagliflozin group and 146 participants (6.8%) in the placebo group (hazard 
+ratio, 0.69; 95% CI, 0.53 to 0.88; P = 0.004). The effects of dapagliflozin were 
+similar in participants with type 2 diabetes and in those without type 2 
+diabetes. The known safety profile of dapagliflozin was confirmed.
+CONCLUSIONS: Among patients with chronic kidney disease, regardless of the 
+presence or absence of diabetes, the risk of a composite of a sustained decline 
+in the estimated GFR of at least 50%, end-stage kidney disease, or death from 
+renal or cardiovascular causes was significantly lower with dapagliflozin than 
+with placebo. (Funded by AstraZeneca; DAPA-CKD ClinicalTrials.gov number, 
+NCT03036150.).
+
+Copyright © 2020 Massachusetts Medical Society.
+
+DOI: 10.1056/NEJMoa2024816
+PMID: 32970396 [Indexed for MEDLINE]
+
+
+2. N Engl J Med. 2023 Jan 12;388(2):117-127. doi: 10.1056/NEJMoa2204233. Epub
+2022  Nov 4.
+
+Empagliflozin in Patients with Chronic Kidney Disease.
+
+The EMPA-KIDNEY Collaborative Group; Herrington WG(1), Staplin N(1), Wanner 
+C(1), Green JB(1), Hauske SJ(1), Emberson JR(1), Preiss D(1), Judge P(1), Mayne 
+KJ(1), Ng SYA(1), Sammons E(1), Zhu D(1), Hill M(1), Stevens W(1), Wallendszus 
+K(1), Brenner S(1), Cheung AK(1), Liu ZH(1), Li J(1), Hooi LS(1), Liu W(1), 
+Kadowaki T(1), Nangaku M(1), Levin A(1), Cherney D(1), Maggioni AP(1), 
+Pontremoli R(1), Deo R(1), Goto S(1), Rossello X(1), Tuttle KR(1), Steubl D(1), 
+Petrini M(1), Massey D(1), Eilbracht J(1), Brueckmann M(1), Landray MJ(1), 
+Baigent C(1), Haynes R(1).
+
+Collaborators: Baigent C, Landray MJ, Wanner C, Herrington WG, Haynes R, Green 
+JB, Hauske SJ, Brueckmann M, Hopley M, von-Eynatten M, George J, Brenner S, 
+Cheung AK, Preiss D, Liu ZH, Li J, Hooi L, Liu W, Kadowaki T, Nangaku M, Levin 
+A, Cherney D, Pontremoli R, Maggioni AP, Staplin N, Emberson J, Hantel S, Goto 
+S, Deo R, Tuttle KR, Hill M, Judge P, Mayne KJ, Ng SYA, Rossello X, Sammons E, 
+Zhu D, Sandercock P, Bilous R, Herzog C, Whelton P, Wittes J, Bennett D, Achiri 
+P, Ambrose C, Badin C, Barton J, Brown R, Burke A, Butler S, Dayanandan R, 
+Donaldson P, Dykas R, Fletcher L, Frederick K, Kingston H, Gray M, Harding E, 
+Hashimoto A, Howie L, Hurley S, Lee R, Luker N, Murphy K, Nakahara M, Nolan J, 
+Nunn M, Mulligan S, Omata A, Pickworth S, Qiao Y, Shah S, Taylor K, Timadjer A, 
+Willett M, Wincott L, Yan Q, Yu H, Bowman L, Chen F, Clarke R, Goonasekera M, 
+Herrington WG, Karsan W, Mafham M, Reith C, Zayed M, Ellison R, Moys R, Stevens 
+W, Verdel K, Wallendszus K, Bowler C, Brewer A, Measor A, Cui G, Daniels C, 
+Field A, Goodenough B, Lawson A, Mostefai Y, Radhakrishnan D, Syed S, Xia S, 
+Adewuyi-Dalton R, Arnold T, Beneat AM, Bhatt A, Bird C, Breach A, Brown L, Caple 
+M, Chavagnon T, Chung K, Clark S, Condurache L, Eichstadt K, Obrero ME, Forest 
+S, French H, Goodwin N, Gordon A, Gordon J, Guest C, Harding T, Hozak M, Lacey 
+M, MacLean D, Messinger L, Moffat S, Radley M, Shenton C, Tipper S, Tyler J, 
+Weaving L, Wheeler J, Williams E, Williams T, Woodhouse H, Chamberlain A, 
+Chambers J, Davies J, Donaldson D, Faria-Shayler P, Fleming-Brown D, Ingell J, 
+Knott C, Liew A, Lochhead H, Meek J, Rodriguez-Bachiller I, Wilson A, Zettergren 
+P, AitSadi R, Barton I, Baxter A, Bu Y, Danel L, Grotjahn S, Kurien R, Lay M, 
+Maskill A, Murawska A, Raff R, Young A, Sardell R, Cejka V, Fajardo-Moser M, 
+Hartner C, Poehler D, Renner J, Scheidemantel F, Bryant M, Hepditch A, Johnson 
+C, Latore E, Miller Y, Price L, Whalen M, Wheeler A, Ng SYA, Ingell J, An Y, 
+Chen Y, Chen P, Dai H, Du H, Feng F, Guo Q, Hou L, Hundei W, Jin B, Li Y, Liu J, 
+Song X, Wang Y, Yu Y, Zhang N, Zhao L, Zhong H, Goh CB, Low YM, Sor SY, Zulkipli 
+FH, Sivanandam S, Arai N, Fukasawa A, Furukawa M, Habuki K, Hayashi S, Isari W, 
+Kanegae S, Kawai M, Kobayashi R, Kuramae T, Kuribayashi C, Maeno S, Masumoto S, 
+Morisaki T, Oda M, Sawada K, Sugamori K, Tatsuzawa A, Tomita A, Yuasa K, Inazawa 
+H, Axler A, Gallo K, Baldini E, Bartolomei Mecatti B, Bianchini F, Ceseri M, 
+Cipressa L, Fabbri G, Lorimer A, Lucci D, Ghavampour S, Knoppe A, 
+Schmidt-Gurtler H, Dumann H, Merscher S, Patecki M, Schlieper GR, Torp A, Weber 
+B, Zietz M, Hohenstein B, Benck U, Draganova D, Weinreich T, Wolf L, Gaidu J, 
+Reiner H, Visnjic M, Steffl D, Breitenfeldt M, Kraemer-Guth A, Braun C, Hagge S, 
+Schomig M, Matthias S, Stoffler D, Schumacher B, Sitter T, Fuessl L, Krappe J, 
+Loutan J, Vielhauer V, Andriaccio L, Maurer M, Winkelmann B, Dursch M, Seifert 
+L, Tenbusch L, Weinmann-Menke J, Boedecker S, Kaluza-Schilling W, Kraus D, 
+Krieger C, Schmude M, Schreiber A, Eckrich E, Tschope D, Arbi A, Lee-Barkey Y, 
+Stratmann B, Prib N, Rolfsmeier S, Schneider I, Rump L, Stegbauer J, Pötz C, 
+Schemmelmann M, Schmidt C, Koch M, Aker S, Küpper A, Martin M, Pfab T, Albert C, 
+Haase M, Zander B, Schneider-Danwitz C, Seeger W, Seeger WA, Zemann B, 
+Stellbrink C, Marx K, Stellbrink E, Brettschneider B, Watson S, Iselt M, 
+Klausmann G, Kummer IN, Kutschat A, Streitenberger S, Girndt M, Markau S, 
+Girakossyan I, Hanf C, Beige J, Wendt R, Schmidt U, Schneider A, Veelken R, 
+Donhauser C, Becker L, Miftari N, Wolfling R, Morlok S, Hugo C, Paliege A, 
+Passauer J, Stumpf J, Fleischer A, Haaser K, Kraemer B, Jochims J, Kruger B, 
+Foellinger C, Reisler A, Strutz F, Haack S, Hohenstatt U, Busch M, Herfurth K, 
+Wolf G, Paul R, Haller H, Kaufeld J, Menne J, Bahlmann-Kroll E, Bergner A, 
+Weihprecht H, Er A, Sonntag F, Turan E, Wittmann M, Klauser F, Voigt E, 
+Schettler V, Schulz E, Rohnstock M, Schettler E, Schroppel B, van Erp R, Kachele 
+M, Ludwig U, Schulte-Kemna L, Kmietschak W, Preiss E, Ruocco M, Heine G, Brzoska 
+M, Gabel S, Büttner C, Sabarai A, Banas B, Bergler T, Ehrl Y, Putz F, Schuster 
+A, Kuhn S, Schramm T, Degenhardt S, Schmidt G, Weiland L, Giebeln-Hudnell U, 
+Kielstein J, Eden G, Fuchs B, Morig G, Winkler M, Darius H, Kriatselis C, Roesch 
+CP, Maselli A, Alscher D, Ketteler M, Schanz M, Schricker S, Rettenmaier B, 
+Schwab A, Pergola P, Leal I, Cagle M, Romo A, Torres A, Joshi S, Barrett K, 
+Africano A, Dodds V, Gowen D, Morris A, Fernandez J, Jimenez G, Viera R, Bruce 
+K, Barrios R, Garcia M, Garcia K, Leal I, Tietjen D, Bains D, Castillo C, Brewer 
+G, Davis J, Freking N, Golson B, Ham S, Roesch J, Suchinda P, Beigh S, Lilavivat 
+U, Bilton J, Bocchicchia K, Turner J, Dahl N, Peixoto A, Kavak Y, Liberti L, 
+Nair H, Page N, Rosenberg S, Simmons K, Isakova T, Frazier R, Mehta R, 
+Srivastava A, Fox P, Hecktman J, Hodakowski A, Martinez C, Phillips R, Stevenson 
+A, Mustafa R, Jansson K, Kimber C, Stubbs J, Tuffaha A, Yarlagadda S, Griffin D, 
+Laundy E, Tang Z, Alicic R, Cooper A, Davis L, Gore A, Goldfaden R, Harvill L, 
+Hichkad L, Johns B, Jones T, Merritt K, Sheldon J, Stanfield J, Alexander L, 
+Preston K, Wood L, Pradhan R, DeRaad R, McIntosh K, Raymond L, Shepperd M, 
+McLaughlin S, Seifert M, Shepherd A, Aiello J, Durham W, Loudermilk L, Manley J, 
+Burnette S, Evans S, Johnson T, Sloan L, Acosta JA, Gillham S, Sloan K, Squyres 
+S, Rocco M, Hawfield A, Bagwell B, Richmond L, Soufer J, Clarke S, Aliu A, 
+Calabrese K, Davis A, Poma V, Spinola T, Magee J, Silva R, Choksi R, Dajani L, 
+Evans J, George A, Krish P, Martins G, Sheikh-Ali M, Sutton D, Driver F, 
+Hanburry A, Hume L, Hurst A, Taddeo M, Turner M, Yousif V, Beddhu S, Al-Rabadi 
+L, Abraham N, Caamano A, Carle J, Gonce V, Staylor K, Zhou N, Bansal S, 
+Bhattarai M, Sharma K, Debnath S, Garza A, Velagapudi C, Rovner S, Almeida J, 
+Casares P, Stewart-Ray V, Almaraz R, Dayrell R, Moncada A, Pulido R, Rodriquez 
+R, Deeb W, DeGoursey K, Gloria R, Greene T, Miller R, Pereira E, Roura M, 
+Domingo D, Dorestin S, Hodge W, Jackson C, Lund D, Taylor K, Boren K, Cleveland 
+B, Gaiser S, Sahani M, Aldrich L, Edmerson E, Limon E, Valletta C, Vasquez P, 
+Provenzano C, Brar N, Henderson H, Keith B, Khai Q, Khairullah Q, Makos G, Topf 
+J, Gasko S, Henschel R, Knapp K, Kozlowski T, LaFleur P, Varughese A, Xue H, Wu 
+P, Arechiga O, Darbeau S, Fechter M, Martinez S, Hanson L, Cooper N, Madera A, 
+Cadorna J, Sheridan R, Sparks H, Eilerman B, Bodine S, Eid W, Flora R, Avery A, 
+Hardy C, Biscoveanu M, Nagelberg S, Cummins T, Rahbari-Oskoui F, Oommen A, 
+Forghani Z, Hitchcock S, Hosein D, Watkins D, Patel M, Lambert A, Newman E, Wood 
+A, Ross T, Topping S, Mulhern J, Murphy L, Vasseur A, Greenwood G, Hadley A, 
+Laurienti D, Marshall C, McLean N, Satko S, Caudill B, Maris J, Rogers J, Vanhoy 
+C, Thomas G, Nakhoul G, O'Toole J, Taliercio J, Cooperman L, Markovic M, Tucky 
+B, Dev D, Hasan A, Yalamanchili H, Jain N, McNeil L, Wines E, Park J, Ghazi A, 
+Hamm M, Patel T, Mottl A, Chang E, Derebail V, Cole E, Froment A, Kelley S, 
+Osmond Foster J, Mahabadi V, Jafari G, Kamarzarian A, Arriaga W, Arteaga D, 
+Machicado R, Naverrete G, Kumar P, Nazeer I, Urquia K, Glider T, Jones V, Rucker 
+S, Wiley J, Pandey R, Arroyo J, Pariani H, Ahmad M, Mozaffari S, Perez E, Budoff 
+M, Roy S, Birudaraju D, Ghanem A, Hamal S, Aronoff S, Petr EJ, Sachson R, Wiebel 
+J, Akram S, Jones L, Knight C, Tarlac M, Ahmed S, Szerlip H, Akinfolarin A, 
+Mehta A, Camp S, Castro C, Cooper Z, Terry J, Awad A, Kothapalli B, Lustig R, 
+Alfaress S, Jasim H, Parrigon M, Karounos D, Ahmed S, Berry M, Oremus R, 
+Hernandez-Cassis C, Ugwu E, Junejo N, Suazo N, Segal M, Kazory A, Brown S, 
+Daniels T, Dayi S, Hogan R, McCray K, Stickley J, Rahman M, Dobre M, Negrea L, 
+Padiyar A, Pradhan N, Rashidi A, Sarabu N, Donley V, Young T, Oguchi G, Onyema 
+J, Damianik K, Dienes J, Plummer-Morgan J, Roman M, Skipper M, Villaruel SA, 
+Williams K, Sugimoto D, Dugas J, Ahmed I, Bhairoo J, Rijos D, Salim H, Gavrila 
+M, Lafferty K, Rabara R, Ruse S, Weetman M, Bushnell J, Power A, Jenkins A, 
+Jones S, Scott A, Byrne C, Jesky M, Cowley A, McHaffie E, Waterfall H, Taylor J, 
+Bough L, Phillips T, Winter-Goodwin B, Kon SP, MacDougall I, Lioudaki E, Shah S, 
+Sharpe C, Aguilar F, Hernandez Pena A, Pugay C, Te A, Finn H, Hanif W, Mostafa 
+S, Aitken A, Draxlbauer K, Grobovaite E, Kearney J, McCarthy T, Gentile G, 
+Browne D, Chellamuthu P, Dugal T, Chant T, Jones L, Laity E, Miners M, Muir J, 
+Swanson E, Frankel A, Tomlinson J, Alegata M, Almasarwah R, Apostolidi A, 
+Vourvou M, Walters T, Taal M, Dukka H, Kolhe N, McDonald C, White K, Ugni S, 
+Gunda S, Oluyombo R, Brindle V, Coutts P, Fuller T, Nadar E, Ramadoss S, 
+Motherwell N, Pajak S, Tonks L, Bhandari S, Bodington R, Hazara A, Fellowes D, 
+Wong C, Goldsmith C, Barnes S, Bennett A, Burston C, Hope S, Hunt N, Kurian L, 
+Fish R, Farrugia D, Lee J, Sadler E, Turner H, Hill C, Brown H, Masengu A, 
+Maxwell P, Bleakley N, Murtagh H, Petchey W, Yiu V, Kellett J, Williams A, 
+Clarke H, Carnall V, Benyon S, Blake C, Estcourt S, Piper J, Morgan N, 
+Hutchinson C, McKinley T, Woodman A, Graham J, Leonard N, Smyth J, Adell V, 
+Hagan S, Caplin B, Oomatia A, Damian E, Sobande T, Doulton T, Delaney M, 
+Montasser M, Hansen J, Loader D, Moon A, Morris F, Sinha S, Chukwu C, Hudson A, 
+Campbell D, Kershaw M, Whittaker S, Irtiza-Ali A, Ghalli F, Nosseir H, Leslie A, 
+Trivedi K, Fraser D, Ali MA, Griffin S, Latif F, Witczak J, Wonnacott A, Jeffers 
+L, Webley Y, Phelan P, Miller-Hodges E, Geddes A, Glenwright M, Hunter A, 
+Pickett T, Moriarty J, Hill L, Tyler A, Ayub W, Evans G, Hewins S, Hewitt D, 
+Read K, Bell S, Cosgrove L, Craik R, Murray S, Bhandary N, Coles H, Easow R, 
+Joseph M, Khwaja A, Jackson Y, Mbuyisa A, Sellars R, Chitalia N, Mohandas C, 
+Gherman A, Kamundi C, Olufuwa O, McCafferty K, Adeleke A, Healy C, Jeyarajah D, 
+Kinsella-Perks E, Smith R, Camilleri B, Buckman C, Finch J, Rivers V, Connor A, 
+Carr S, Shainberg L, Lewington A, Baker R, Dorey S, Tobin K, Wheatley R, 
+Banerjee D, Hull R, Abat S, Paul R, Karim M, Htet Z, Tufail S, Varma R, Convery 
+K, Fottrell-Gould D, Hudig L, Tropman E, Abdul-Samad T, Grace A, Phipps M, 
+Suckling R, Somalanka S, Sood B, Swift P, Acheampong S, Ansu K, Augustin M, 
+Sampson A, Vinall L, Wren K, Wanninayake S, Wooding N, Edwards H, Owen L, Bolton 
+S, Carson M, Matthews M, Brunskill N, Jesus-Silva J, Howson A, 
+Quashie-Akponeware M, Tindall H, Nethaji C, Eldon H, Patel R, Mark P, Rankin A, 
+Sullivan M, Forsyth K, McDougall R, Dasgupta T, Davies L, Ryder M, Grimmer P, 
+Macdonald C, Webster M, Newcastle N, Ellam T, Wong E, Meshykhi C, Webster A, 
+Wilson P, Vilar E, Berdeprado J, Doctolero E, Wilkinson L, McCarroll F, Ammar H, 
+Kuan Y, Moran C, Shivashankar G, Campbell R, Glowski D, McDermott P, Ali A, 
+Patel Z, Bond C, Whalley G, Zhang H, Yang L, Zhang L, Kan T, Zhu L, Zhao J, Hou 
+W, Wu J, Cheng H, Bian W, Zhao Z, Shao F, Cao H, Jiao X, Niu P, Niu J, Chen Y, 
+Zhang L, Zhu S, Lin H, Yao S, Chen J, Jiang Y, Hu Y, Xiao H, Yang F, Zhang X, 
+Guo B, Jin Q, Liu L, Xiao X, Xie Y, Meng T, Xu C, Huang J, Xu Y, Kong W, Wang X, 
+Liu Q, Wang X, Gao M, Hu X, Lu Y, Wang L, Peng K, Wang W, Gong Q, Cai J, Li X, 
+Liu X, Zhou S, Liu H, Weng Y, Tang S, Yao Y, Zhao S, Cheng C, Wei W, Li N, 
+Mazlan SA, Bahtar AZ, Katiman E, Othman N, Mushahar L, Mazlan N, Safiee NS, 
+Ramasamy S, Wong HS, Rosdi HA, Tan EZZ, Tay JF, Teng KS, Yahaya H, Liu WJ, Ee 
+LW, Khoo KKL, Yusoff YM, Nor FSM, Ahmad MK, Seman MR, Tan CHH, Ngu LLS, Chan 
+JYM, Peji J, Loh CL, Lee YY, Ramanaidu S, Thong KM, Wong YH, Junus S, Ching CH, 
+Asmee MF, Ku Md Razi KR, Low CL, Sim CSB, Tham ZD, Abdullah NK, Chen TM, Chan 
+YC, Chang E, Kang HY, Lee KQ, Lee SA, Lee AK, Vinathan J, Cader RA, Mustafar R, 
+Kamaruzaman L, Mohd R, Ismail R, Leong CM, Low CK, Wong LW, Adnan N, Ibrahim S, 
+Wahab MZA, Bavanandan S, Lim YS, Mohamad WHW, Jaafar SM, Fauzi NAM, Sudin A, Lim 
+SK, Gan CC, Hing A, Razali WAFA, Liew YF, Chan CBT, Cheng MC, Ong YC, Ong LM, 
+Affandi FAM, Rahmat K, Peng BC, Amat M, Ahmad NH, Mah DY, Tye YL, Azhari Z, 
+Zaini SNM, Musa MA, Miswan NA, Ramli R, Ahmad NA, Goh BL, Ahmad NI, Ibrahim FH, 
+Ng TJ, Shanmuganathan M, Tay LL, Harun Z, Ramli S, Yusof N', Rahman RA, Hafidz 
+MIA, Sharif NHM, Awang IY, Nakashima E, Imamine R, Minatoguchi M, Miura Y, 
+Nakaoka M, Suzuki Y, Yoshikawa H, Shin K, Fujita K, Iwasa M, Sasajima H, Sato A, 
+Hamamoto Y, Fujita Y, Haraguchi T, Hyo T, Izumi K, Komiya T, Kubota S, Kurose T, 
+Kuwata H, Nakatani S, Oishi K, Okamoto S, Okamura K, Takeoka J, Tanaka N, 
+Tanigaki K, Toda N, Watanabe K, Komori H, Kumuji R, Takesada A, Tanaka A, 
+Maruyama S, Hasegawa T, Ishiguro A, Ishimoto T, Ito K, Kamimura Y, Kato N, Kato 
+S, Kojima H, Kosugi T, Maeda K, Mizuno M, Saito S, Sato H, Sato Y, Suzuki Y, 
+Tanaka A, Yasuda Y, Hasegawa F, Hayashi M, Higashi S, Shimamura K, Sumi M, 
+Tajima K, Unekawa C, Wakayama K, Wakita Y, Otani T, Imai A, Kawashima S, Kogure 
+E, Sato T, Takezawa M, Yoshida S, Araki H, Katsuda Y, Konishi M, Matsunaga T, Oe 
+M, Ogane K, Sakai M, Takahashi T, Yamano T, Yokoyama T, Ito H, Katayama M, 
+Kuroda E, Ikeda T, Kojo T, Yoshidome E, Mizumachi R, Yamamoto A, Yamasaki N, 
+Yamasaki Y, Wada J, Eguchi J, Higuchi C, Katayama A, Kinomura M, Kitagawa M, 
+Kitamura S, Miyamoto S, Morinaga H, Nakatsuka A, Nojima I, Shikata K, Sugiyama 
+H, Tanabe K, Tsuji K, Uchida H, Watanabe M, Hashimoto C, Kato T, Yamamoto S, 
+Wada T, Fukagawa M, Hamano N, Koizumi M, Komaba H, Nakagawa Y, Iwamoto M, 
+Masutani K, Katanosaka A, Kiyota M, Uchi H, Ueda Y, Yamamoto S, Nagasu H, Itano 
+S, Iwakura T, Kadoya H, Kanda E, Kashihara N, Kidokoro K, Kondo M, Sasaki T, 
+Satoh M, Tokuyama A, Umeno R, Wada Y, Yamamoto T, Yamanouchi Y, Abe M, Inukai Y, 
+Ogawa W, Asahara S, Fujii H, Goto S, Hirota Y, Hosooka T, Kono K, Nishi S, Okada 
+Y, Sakaguchi K, Sugawara K, Takahashi M, Takai T, Tamori Y, Watanabe K, Kitajima 
+M, Nishi M, Wada J, Ito Y, Kamiya H, Asai A, Asai N, Asano S, Banno S, Ejima Y, 
+Hase H, Hayami T, Himeno T, Ishikawa T, Ito M, Iwagaitsu S, Kasagi R, Kato Y, 
+Kato M, Kato K, Katsuno T, Kawai M, Kinashi H, Kondo M, Koshino M, Matsuoka N, 
+Morishita Y, Motegi M, Nakamura J, Shimoda H, Sugiyama H, Tsunekawa S, Yamaguchi 
+M, Takahashi K, Watada H, Funayama T, Furukawa Y, Gohda T, Goto H, Kaga H, 
+Kanaguchi Y, Kanazawa A, Kaneko K, Kano T, Kihara M, Kimura S, Kobayashi T, 
+Maiguma M, Makita Y, Mano S, Mita T, Miyatsuka T, Murakoshi M, Muto M, Nakata M, 
+Nakata J, Nishida Y, Nohara N, Ogihara T, Sato D, Sato J, Sato H, Suzuki Y, 
+Suzuki R, Suzuki H, Takagi M, Tamura Y, Uchida T, Ueda S, Asawa M, Miyaji M, 
+Nagashima E, Shibata Y, Yanagisawa E, Yamauchi T, Hirakawa Y, Nishi H, Shojima 
+N, Horikawa S, Nakayama Y, Yamada N, Omori Y, Yano S, Ioka M, Kuwabara N, Nagano 
+R, Nozawa M, Osawa Y, Maegawa H, Kume S, Araki S, Miyazawa I, Morino K, Kawai I, 
+Sobata M, Takaoka M, Iwaita Y, Udagawa T, Inamori A, Kawase A, Yamanaka A, 
+Shimano H, Fujita A, Iwasaki H, Kai H, Osaki Y, Saito C, Sekiya M, Tsunoda R, 
+Yamagata K, Nakamura R, Yamada A, Ohsugi M, Awazawa M, Bouchi R, Hashimoto S, 
+Hashimoto M, Hisatake T, Ihana N, Ishizuka K, Izumi K, Kajio H, Kobayashi M, 
+Kodani N, Maruyama K, Matsumoto M, Matsushita M, Nakamura T, Sugiyama T, Tanabe 
+A, Terakawa A, Ueki K, Orimo Y, Ozawa T, Takahira E, Yamasaki Y, Haneda M, 
+Tomita T, Akimoto S, Fujimoto A, Ishihara K, Murakami C, Nishiyama A, Toyonaga 
+Y, Uozumi K, Yamaji Y, Shigehara T, Okajyo J, Shimizu Y, Iwasaki S, Fukao Y, 
+Furusho M, Nunokawa S, Katagiri H, Izumi T, Kaneko K, Kodama S, Miyazaki M, 
+Munakata Y, Nagasawa T, Oe Y, Sugawara H, Takahashi K, Hirata K, Inomata K, 
+Otomo S, Uchida T, Yamashita C, Kiyosue A, Tamura R, Dube F, Bolduc M, Talbot 
+MC, Cham L, Lai V, Tse J, Jolly S, Duck T, Lyle S, Epp R, Galloway C, Haskett S, 
+Matvienko E, Paulsen L, Moist L, Lozon Z, Ramsey T, Whitmore B, Al-Zeer B, 
+Macleod P, O'Sullivan A, Sheriff Z, Tholl S, Pandey A, Armstrong S, Gebeyehu B, 
+Toth P, Goldenberg R, Jahangiriesmaili M, Sanguila S, Suresh N, Talsania T, 
+Zalunardo N, Agharazii M, Roussel MP, Saillant A, Samson F, Bajaj H, Bhavsar M, 
+Dhall P, Dhillon G, Grewal B, Nimbkar T, Madore F, Marcotte G, Steen O, Bullen 
+M, Raguwaran S, Valleteau A, Langlois MF, Brown C, Steele A, Garrity M, Ghate T, 
+Robinson H, Tolibas M, Tailor C, Elliott L, McClary-Wright C, Boreky F, Fikry S, 
+Ali A, Barot C, Basily W, Saram T, Varad V, Khandwala H, Aguilera A, Alvarez P, 
+Gill B, Huda N, Navivala A, Pinto D, Bevilacqua M, Fung E, Hernandez G, Mann P, 
+Saini J, Rabasa-Lhoret R, Bovan D, Devaux M, Barnini C, Leoncini G, Manco L, 
+Nobili G, Piemontese M, Aucella F, Grifa R, Totaro F, La Manna G, Capelli I, 
+Cianciolo G, Lerario S, Zappulo F, Rosati A, Fani F, Spatoliatore G, Gesualdo L, 
+Pesce F, Russo M, Zippo M, Cafiero C, Motta D, Bianco S, Bilucaglia D, Messa P, 
+Pavone L, Tripodi F, Vettoretti S, Fioretto P, Carraro G, Farnia F, Postal A, 
+D'Amelio A, Cardone A, Piccinni G, Aloisi A, Scolari F, Alberici F, Guerini A, 
+Saccà C, Salviani C, Zani R, Nicola L, Garofalo C, Liberti ME, Minutolo R, 
+Pennino L, Polese L, Mené P, Barberi S, Falcone C, Russo F, Caroppo M, 
+Santorelli G, Rivera R, Santoro D, Giuffrida A, Zirino F, Calvi C, Estienne L, 
+Gambaro G, Gangemi C, Ortalda V, Pessolano G, Grandaliano G, Baccaro R, Ferraro 
+P, Mangiacapra R, Melandri M, Foligno N, Quartagno R, Vezzoli G, Brioni E.
+
+Author information:
+(1)The affiliations of the members of the writing committee are as follows: the 
+Clinical Trial Service Unit and Epidemiological Studies Unit, Nuffield 
+Department of Population Health (W.G.H., N.S., J.R.E., D.P., P.J., K.J.M., 
+S.Y.A.N., E.S., D.Z., M.H., W.S., K.W., M.J.L., C.B., R.H.), and the Medical 
+Research Council Population Health Research Unit (W.G.H., N.S., J.R.E., D.P., 
+M.H., M.J.L., C.B., R.H.), University of Oxford, Oxford; University Clinic 
+Würzburg, Würzburg (C.W., S.B.), Boehringer Ingelheim International (S.J.H., 
+D.S., J.E., M.B.) and Boehringer Ingelheim Pharmaceuticals (M.P.), Ingelheim am 
+Rhein, Elderbrook Solutions, Bietigheim-Bissingen (D.M.), the Fifth Department 
+of Medicine, University Medical Center Mannheim (S.J.H.) and the First 
+Department of Medicine, Faculty of Medicine Mannheim (M.B.), University of 
+Heidelberg, Mannheim, and the Department of Nephrology, Hospital Rechts der 
+Isar, Technical University of Munich, Munich (D.S.) - all in Germany; Duke 
+Clinical Research Institute, Durham, NC (J.B.G.); University of Utah, Salt Lake 
+City (A.K.C.); National Clinical Research Center of Kidney Diseases, Jinling 
+Hospital, Nanjing University School of Medicine, Nanjing (Z.-H.L.), and Fuwai 
+Hospital, Chinese Academy of Medical Sciences, National Center for 
+Cardiovascular Diseases, Beijing (J.L.) - both in China; Hospital Sultanah 
+Aminah, Johor Bahru, Malaysia (L.S.H., W.L.); the University of Tokyo School of 
+Medicine, Toranomon Hospital (T.K.), and the University of Tokyo School of 
+Medicine (M.N.), Tokyo, Tokai University School of Medicine, Isehara (S.G.) - 
+both in Japan; University of British Columbia, Vancouver (A.L.), and University 
+of Toronto, Toronto (D.C.) - both in Canada; Università degli Studi and IRCCS 
+Ospedale Policlinico San Martino di Genova, Genoa (R.P.), and Associazione 
+Nazionale Medici Cardiologi Ospedalieri Research Center, Florence (A.P.M.) - 
+both in Italy; University of Pennsylvania Perelman School of Medicine, 
+Philadelphia (R.D.); Providence Health, Renton, and University of Washington, 
+Seattle (K.R.T.) - both in Washington; and Hospital Universitari Son Espases, 
+Health Research Institute of the Balearic Islands, University of the Balearic 
+Islands, Palma de Mallorca, Spain (X.R.).
+
+Comment in
+    Nat Rev Nephrol. 2023 Jan;19(1):3. doi: 10.1038/s41581-022-00659-9.
+    N Engl J Med. 2023 Jan 12;388(2):179-180. doi: 10.1056/NEJMe2215286.
+    Ann Intern Med. 2023 Mar;176(3):JC26. doi: 10.7326/J23-0009.
+    MMW Fortschr Med. 2023 Apr;165(7):26-27. doi: 10.1007/s15006-023-2531-x.
+    N Engl J Med. 2023 Jun 15;388(24):2300. doi: 10.1056/NEJMc2301923.
+    N Engl J Med. 2023 Jun 15;388(24):2300-2301. doi: 10.1056/NEJMc2301923.
+    N Engl J Med. 2023 Jun 15;388(24):2301. doi: 10.1056/NEJMc2301923.
+    N Engl J Med. 2023 Jun 15;388(24):2301-2302. doi: 10.1056/NEJMc2301923.
+
+BACKGROUND: The effects of empagliflozin in patients with chronic kidney disease 
+who are at risk for disease progression are not well understood. The EMPA-KIDNEY 
+trial was designed to assess the effects of treatment with empagliflozin in a 
+broad range of such patients.
+METHODS: We enrolled patients with chronic kidney disease who had an estimated 
+glomerular filtration rate (eGFR) of at least 20 but less than 45 ml per minute 
+per 1.73 m2 of body-surface area, or who had an eGFR of at least 45 but less 
+than 90 ml per minute per 1.73 m2 with a urinary albumin-to-creatinine ratio 
+(with albumin measured in milligrams and creatinine measured in grams) of at 
+least 200. Patients were randomly assigned to receive empagliflozin (10 mg once 
+daily) or matching placebo. The primary outcome was a composite of progression 
+of kidney disease (defined as end-stage kidney disease, a sustained decrease in 
+eGFR to <10 ml per minute per 1.73 m2, a sustained decrease in eGFR of ≥40% from 
+baseline, or death from renal causes) or death from cardiovascular causes.
+RESULTS: A total of 6609 patients underwent randomization. During a median of 
+2.0 years of follow-up, progression of kidney disease or death from 
+cardiovascular causes occurred in 432 of 3304 patients (13.1%) in the 
+empagliflozin group and in 558 of 3305 patients (16.9%) in the placebo group 
+(hazard ratio, 0.72; 95% confidence interval [CI], 0.64 to 0.82; P<0.001). 
+Results were consistent among patients with or without diabetes and across 
+subgroups defined according to eGFR ranges. The rate of hospitalization from any 
+cause was lower in the empagliflozin group than in the placebo group (hazard 
+ratio, 0.86; 95% CI, 0.78 to 0.95; P = 0.003), but there were no significant 
+between-group differences with respect to the composite outcome of 
+hospitalization for heart failure or death from cardiovascular causes (which 
+occurred in 4.0% in the empagliflozin group and 4.6% in the placebo group) or 
+death from any cause (in 4.5% and 5.1%, respectively). The rates of serious 
+adverse events were similar in the two groups.
+CONCLUSIONS: Among a wide range of patients with chronic kidney disease who were 
+at risk for disease progression, empagliflozin therapy led to a lower risk of 
+progression of kidney disease or death from cardiovascular causes than placebo. 
+(Funded by Boehringer Ingelheim and others; EMPA-KIDNEY ClinicalTrials.gov 
+number, NCT03594110; EudraCT number, 2017-002971-24.).
+
+Copyright © 2022 Massachusetts Medical Society.
+
+DOI: 10.1056/NEJMoa2204233
+PMCID: PMC7614055
+PMID: 36331190 [Indexed for MEDLINE]
+
+
+3. N Engl J Med. 2020 Dec 3;383(23):2219-2229. doi: 10.1056/NEJMoa2025845. Epub 
+2020 Oct 23.
+
+Effect of Finerenone on Chronic Kidney Disease Outcomes in Type 2 Diabetes.
+
+Bakris GL(1), Agarwal R(1), Anker SD(1), Pitt B(1), Ruilope LM(1), Rossing P(1), 
+Kolkhof P(1), Nowack C(1), Schloemer P(1), Joseph A(1), Filippatos G(1); 
+FIDELIO-DKD Investigators.
+
+Collaborators: Bakris GL, Filippatos G, Agarwal R, Anker SD, Ruilope LM, Pitt B, 
+Vallejos A, MacIsaac R, Schernthaner G, Gillard P, Canziani MEF, 
+Temelkova-Kurktschiev T, Burgess E, Tobe S, González F, Liu ZH, Cadena Bonfanti 
+AÁ, Jaramillo CF, Prazny M, Rossing P, Strand J, Marre M, Schmieder R, Wanner C, 
+Sarafidis PA, Chan J, Rosivall L, Eustace J, Grossman E, Yagil Y, Remuzzi G, 
+Koya D, Wada T, Madero Rovalo M, Gansevoort R, Kooy A, Finnes T, Leon F, 
+Gumprecht J, Teixeira E Costa F, Dreval A, Vathsala A, Amod A, Kim SG, Lee BW, 
+Santos JP, Tengmark BO, Burnier M, Lee CT, Yamwong S, Sari R, McCafferty K, 
+Mankovsky B, Adler S, Fried L, Toto R, Williams M, Khanh TQ, Epstein M, Maggioni 
+A, Chertow G, DiBona G, Friede T, Lopez-Sendon J, Rouleau J, Collamati S, West 
+L, May A, Christopher L, King M, Beakhouse N, Lindroth A, Hussell M, Fedorov C, 
+You G, Alta D, Schloemer P, Tasto C, Mentenich N, Gerstner J, Buytendach J, 
+Gregory M, Hadisusanto Y, Klein C, Tuemer A, Zywno K, Roberts L, Lage A, 
+Ferreira AC, Palombo G, Brinker M, Horvat-Broecker A, Joseph A, Nowack C, 
+Aizenberg D, Bartolacci I, Besada D, Bittar J, Chahin M, Elbert A, Gelersztein 
+E, Liberman A, Maffei L, Pérez Manghi F, Sanabria H, Viñes G, Wassermann A, 
+Abhayaratna W, Acharya S, Ekinci E, Lee D, Mah PM, Nelson C, Packham D, Pape A, 
+Roger S, Stephenson H, Suranyi M, Wittert G, Vale E, Clodi M, Ebenbichler C, 
+Fliesser-Görzer E, Hanusch U, Krebs M, Lhotta K, Ludvik B, Mayer G, Neudorfer P, 
+Paulweber B, Prager R, Preiß W, Prischl F, Schernthaner GH, Sourij H, Wiesholzer 
+M, Doubel P, Engelen W, Hougardy JM, Krzesinski JM, Maes B, Speeckaert M, Stas 
+K, van Gaal L, Vanbelleghem H, Antunes D, Botelho R, Brito C, Canani L, Canziani 
+ME, Cerqueira M, de Paula R, Eliaschewitz F, Figueiredo CE, Forti A, Hissa M, 
+Leite M Jr, Lima E, Noronha I, Paolino B, Paschoalin N, Paschoalin R, Pecoits 
+Filho R, Pereira M, Portes E, Precoma D, Rea R, Riella M, Salles JE, 
+Vasconcellos E, Vencio S, Apostolova E, Boshnyashka R, Farah G, Georgiev D, 
+Gushterova V, Klyuchkova N, Lucheva M, Manova P, Minkova D, Nonchev B, 
+Pichmanova M, Prakova Z, Rangelov R, Rashkov R, Stanchev P, 
+Stoyanovska-Elencheva B, Tagarev Z, Temelkova-Kurktschieva T, Vasileva S, 
+Yoncheva-Mihaylova M, Barre P, Carlson B, Conway J, Cournoyer S, Dumas R, Fikry 
+S, Goluch R, Hamet P, Hart R, Henein S, Liutkus J, Madore F, Martinho V, Mazza 
+G, McFarlane P, O'Keefe D, Peterson S, Schwartz D, Shu D, Steele A, Tellier G, 
+Tennankore K, Tsoukas G, Tytus R, Vitou L, Walsh M, Weisnagel S, Wilderman I, 
+Yale JF, Cobos J, Godoy J, Lobos S, Palma JC, Prieto JC, Reyes E, Romero C, 
+Saavedra V, Vega M, Bu R, Cai H, Chen N, Chen Q, Chen D, Cheng J, Dong Y, Dong 
+J, Guan T, Hao C, Huang W, Jiang F, Lei M, Li L, Li Z, Li X, Li J, Li Y, Liang 
+X, Liang B, Liu F, Liu Y, Liu Y, Liu Z, Long G, Lu G, Lu W, Lu Y, Luo P, Ma J, 
+Mo Z, Niu J, Peng A, Shen J, Shen F, Shi B, Su Q, Sun Z, Tang S, Tong N, Wang H, 
+Wang X, Wang L, Wang G, Wang J, Wang Y, Wang L, Wei J, Wu T, Wu C, Xing C, Xiong 
+F, Xu X, Xu N, Yan T, Yang J, Yin A, Zeng L, Zhang H, Zhang Y, Zhang Y, Zhao W, 
+Zhao Z, Zheng H, Zhong L, Zhu D, Zhuang Y, Arango C, Barrera S, Beltrán López N, 
+Benitez D, Blanco G, Cadena A, Coronel J, Cure C, Durán C, González A, Guzmán G, 
+Hernández E, Ibarra J, Jaramillo C, Jaramillo N, Kattah W, Molina D, Sánchez G, 
+Terront M, Trujillo F, Urina M, Vargas R, Villegas I, Yupanqui H, Alferi D, 
+Brada M, Brezina J, Bucek P, Edelsberger T, Gulakova D, Hasalova Zapletalova J, 
+Hola O, Hornova L, Houdova J, Hrmova H, Karasek D, Kopecka S, Kovar R, Krcova E, 
+Kuchar J, Kutejova V, Lubanda H, Matyasek I, Mokrejsova M, Okenka L, Pumprla J, 
+Tomanek P, Bech J, Faber J, Gislason G, Hangaard J, Jaroslaw Pacyk G, Juhl C, 
+Krarup T, Lindhardt M, Madsbad S, Nielsen J, Pedersen-Bjergaard U, Poulsen P, 
+Rasmussen O, Schousboe K, Honkasalo M, Humaloja K, Kananen K, Kantola I, 
+Koistinen A, Korsoff P, Lahtela J, Nieminen S, Nieminen T, Sadeharju K, 
+Sulosaari S, Cariou B, Chantrel F, Clavel S, Combe C, Fauvel JP, Gallouj K, 
+Gouet D, Guerci B, Guerrot D, Hourmant M, Klein A, Mariat C, Mesbah R, Le Meur 
+Y, Monier A, Moranne O, Serusclat P, Vendrely B, Verges B, Zaoui P, Axthelm C, 
+Bergmann A, Birkenfeld AL, Braun H, Busch K, Contzen C, Degenhardt S, Derwahl K, 
+Giebel T, Hagenow A, Haller H, Hasslacher C, Horacek T, Jungmair W, Kloos C, 
+Koch T, Krüger T, Mühlfeld A, Müller J, Pfützner A, Pistrosch F, Rose L, Rump L, 
+Schettler V, Schiefke I, Schlichthaar H, Schröppel B, Schürholz T, Sigal H, 
+Stemler L, Strack G, Täschner H, Toursarkissian N, Tschöpe D, Ulmer A, van der 
+Giet M, Winkelmann BR, Boletis I, Hatziagelaki E, Ioannidis I, Kounadi T, 
+Makriniotou I, Papadopoulou D, Papagianni A, Passadakis P, Stefanidis I, Ip TP, 
+Lee P, Luk OYA, Wang A, Yeung V, Bajcsi D, Danos P, Harcsa E, Kazup S, Keltai K, 
+Kirschner R, Kiss J, Kovacs L, Lamboy B, Literati-Nagy B, Mileder M, Nagy L, 
+Noori E, Nyirati G, Petro G, Schneider K, Szocs A, Vasas S, Wudi K, Zilahi Z, 
+Zsom M, Eustace J, Holian J, Reddan D, O'Meara Y, Abramof Ness R, Adawi F, 
+Armaly Z, Atar S, Ben Chetrit S, Berar Yanay N, Chernin G, Darawsha M, Efrati S, 
+Elias M, Farber E, Glandt M, Halabi M, Khazim K, Liberty I, Mosenzon O, Nimer A, 
+Schwartz D, Wainstein J, Zukermann R, Avogaro A, Battaglia GG, Bonora E, Bossi 
+CA, Calabrò P, Cavalot FL, Cimino R, Cozzolino MG, Fiaccadori E, Fiorina P, 
+Giorda CB, Gregorini MC, La Manna G, Maggi DC, Pani A, Perico N, Piatti P, 
+Pisani A, Ponzani P, Santorelli G, Santoro D, Tonolo G, Trevisan R, Veronelli 
+AM, Araki H, Ebisui O, Fujita N, Furuya R, Hamamoto Y, Hatazaki M, Hayashi T, 
+Higashi T, Hirohata Y, Horinouchi S, Inagaki M, Ishii M, Ishiko T, Jinnouchi H, 
+Kanai H, Kanda D, Kanehara H, Kashima M, Kato K, Katsuki T, Kawamitsu K, 
+Kawasaki S, Kikuchi F, Kikuchi H, Kobayashi K, Koide J, Kubota M, Kusano Y, 
+Maeda H, Matsubayashi S, Matsumoto K, Matsuo Y, Matsuoka N, Miyaoka H, Murao S, 
+Nakayama M, Nakazawa J, Nomiyama T, Noritake M, Ogiwara T, Ohashi H, Okamoto H, 
+Osonoi T, Sasaki N, Sekigami T, Shibasaki T, Shibata H, Shinoda J, Sobajima H, 
+Sugitatsu K, Sugiura T, Sugiyama T, Suzuki D, Suzuki H, Suzuki M, Takeda A, 
+Tanaka A, Tanaka S, Tsunematsu I, Ujihara M, Yamada D, Yamada M, Yamagata K, 
+Yamakawa K, Yamakawa F, Yamasaki Y, Yambe Y, Yanagida T, Yanai H, Yasuda T, 
+Kriauciuniene D, Lasiene J, Navickas A, Radzeviciene L, Urbanaviciene E, Urbonas 
+G, Velaviciene A, Abd Ghani R, Azizah Aziz N, Lee LY, Loh CL, Mohd Ali N, Mohd 
+Noor N, Nik Ahmad NNF, Ratnasingam J, Wan Hasan WHHB, Wan Mohamed WMI, Avila 
+Pardo S, Bastidas Adrian M, Chew Wong A, Escobedo de la Peña J, Fanghänel Salmón 
+G, González Gálvez G, Gutiérrez Ochoa R, Irizar Santana S, Méndez Machado G, 
+Nevarez Ruiz L, Ramos Ibarra D, Ramos López G, Sauque Reyna L, Solache Ortiz G, 
+Valdez Ortiz R, Villagordoa Mesa J, Bakker RC, Barendregt JNM, Boonstra AH, Bos 
+W, Brouwer CB, van Buren M, Krekels M, van Leendert RJM, Lieverse LAG, Luik PT, 
+Lars Penne E, Smak Gregoor P, Vogt L, Baker J, Crawford V, Cutfield R, Dunn P, 
+Krebs J, Nirmalaraj K, Scott R, Smuts N, Eriksen E, Høivik H, Karlsson T, Munk 
+PS, Radtke M, Risberg K, Rocke J, Solnør L, Stenehjem AE, Tafjord AB, Pamugas G, 
+Panelo A, Perez R, Tanque M, Tirador L, Villa M, Butrymowicz P, Ciechanowski K, 
+Cieslik G, Franek E, Hoffmann M, Krzykowska J, Kurnatowska I, Landa K, 
+Madrzejewski A, Madziarska K, Mazur S, Napora P, Nowicki M, Ocicka-Kozakiewicz 
+A, Rewerska B, Rusicka T, Ruxer J, Skokowska E, Stankiewicz A, Stompor T, 
+Tiuryn-Petrulewicz A, Wasilewska K, Wierusz-Wysocka B, Wnetrzak-Michalska R, 
+Almeida E, Ballesteros R, Barreto C, Beirao I, Birne R, Esteves C, Guia J, 
+Heitor S, Marques O, Melo P, Nolasco F, Pereira A, Roque C, Rosario F, Silva G, 
+Silva A, Vila Lobos A, Cortes-Maisonet G, Roman-Miranda A, Albota A, Bala C, 
+Barbonta H, Caceaune E, Catrinoui D, Constantin C, Dumitrescu A, Mindrescu N, 
+Mistode C, Negrisanu G, Onaca A, Paveliu S, Pintilei E, Pop L, Popa A, Popescu 
+A, Radulian G, Szilagyi I, Turcu L, Vacaru G, Vlad A, Antsiferov M, Arkhipov M, 
+Babkin A, Barbarash O, Baranov V, Chernyavskaya E, Demko A, Edin A, Ermakova P, 
+Fadeev V, Galyavich A, Gaysina L, Gordeev I, Ipatko I, Kalashnikova M, Khalimov 
+Y, Klimontov V, Kobalava Z, Kosmacheva E, Koziolova N, Kvitkova L, Levashov S, 
+Libis R, Marasaev V, Malykh N, Martynenko V, Malyutina S, Merai I, Mkrtumyan A, 
+Nechaeva G, Petunina N, Palyutin S, Pimenov L, Rechkova E, Rodionova T, Rymar O, 
+Sardinov R, Semenova O, Sherenkov A, Solovev O, Smolyarchuk E, Strongin L, 
+Ukhanova O, Verlan N, Vorokhobina N, Yakhontov D, Yakushin S, Zakharova E, 
+Zalevskaya A, Zanozina O, Zhdanova E, Zhukova L, Zykova T, Sum CF, Suhail SM, 
+Tan RS, Wong E, Babikova J, Buganova I, Dzupina A, Ochodnicka Z, Dalibor D, 
+Sosovec S, Spodniakova D, Ahmed F, Bhana S, Distiller L, Jansen van Rensburg D, 
+Joshi M, Joshi S, Lakha D, Mitha E, Podgorski G, Ranjith N, Rayner B, Rheeder P, 
+Sarvan M, Seeber M, Siebert H, Tayob M, Trokis J, Urbach D, Zyl LV, Choi BS, 
+Choi MG, Chung C, Hwang Y, Kim C, Kim I, Kim J, Kim S, Kim S, Kim TH, Lee W, Lee 
+B, Lee KW, Oh KH, Oh JE, Oh YK, Oh DJ, Park J, Shin SJ, Sung SA, Yu JM, Agraz I, 
+Ampudia FJ, Bouarich H, Calero F, Castro C, Cigarrán Guldris S, Cruzado Garrit 
+J, de Álvaro F, Galcerán J, González Albarrán O, Hernández Jaras J, Ibernón M, 
+Martínez Deben F, Martínez Esteban MD, Pascual Izuel JM, Martins J, Mediavilla 
+J, Michán A, Poch E, Polaina Rusillo M, Sánchez Juan C, Santamaría Olmo R, 
+Segura de la Morena JJ, Soto A, Troya M, Bruchfeld A, Curiac D, Eliasson K, 
+Frank M, Guron G, Hellberg O, Hellgren M, Larnefeldt H, Lindholm CJ, Löndahl M, 
+Rein-Hedin E, Soveri I, Spaak J, Ackermann D, Bilz S, Forster C, Kalbermatter S, 
+Kistler A, Pechère-Bertschi A, Schultes B, Chang CT, Hung CC, Jiang JY, Lin SL, 
+Tarng DC, Tu ST, Wu MS, Wu MJ, Deerochanawong C, Kitiyakara C, Ophascharoensuk 
+V, Pongchaiyakul C, Satirapoj B, Eren N, Gul I, Gulel O, Kocyigit I, Kumbasar A, 
+Sahin I, Sayin B, Tavli T, Ustundag S, Yenicerioglu Y, Bondarets I, Botsyurko V, 
+Chernikova V, Donets O, Fushtey I, Grachova M, Isayeva A, Kogut D, Komisarenko 
+J, Kravchun N, Malyar K, Martynyuk L, Maslyanko V, Myshanych H, Pererva L, 
+Pertseva N, Serhiyenko O, Smirnov I, Sokolova L, Stryzhak V, Vlasenko M, 
+AbouSaleh A, Barratt J, Dang C, Kahal H, Kirk A, Kilvert A, Kon SP, Patel D, 
+Rice S, Vijayaraman A, Wong YK, Gibson M, Wahba M, Zaidi R, Acosta I, Adams A, 
+Ajani D, Ali S, Alicic R, Al-Karadsheh A, Alla S, Allison D, Andrawis N, Arif A, 
+Awad A, Azizad M, Bahrami M, Bansal S, Barag S, Barakzoy A, Barney M, Barzilay 
+J, Bashir K, Bautista J, Beddhu S, Belo D, Benjamin S, Berenji R, Bhargava A, 
+Birriel J, Brietzke S, Brosius F, Brusco O, Burgner A, Busch R, Canadas R, 
+Caramori M, Cardona J, Case C, Cruz H, Dandillaya R, Dawoud D, Din Z, Dixon B, 
+Doshi A, Drakakis J, El Shahawy M, El-Meanawy A, El-Shahawy M, Evans J, Fadda G, 
+Farooq U, Fernando R, Fink R, First B, Fitz-Patrick D, Flack J, Fluck P, 
+Fogelfeld L, Fonseca V, Frias J, Galphin C, Garcia-Mayol L, Goldstein G, 
+Gonzalez E, Gonzalez-Abreu F, Gore A, Grant D, Habwe V, Hamilton M, Hammoud J, 
+Handelsman S, Hartman I, Heigerick G, Henry A, Hernandez G, Hernandez-Cassis C, 
+Herrera C, Hertel J, Huang W, Iglesias R, Iranmanesh A, Jackson T, Jain M, 
+Jamerson K, Johnson K, Judd E, Kaplan J, Kayali Z, Khan B, Khan M, Kharait S, 
+Kirkman MS, Kopyt N, Kotzker W, Kovesdy C, Kreit C, Krishna A, Kronfli S, Lee K, 
+LeJeune D, Lemus B, Leon-Forero C, Linfert D, Lora H, Lurie A, Maddukuri G, 
+Magno A, Maletz L, Mandayam S, Markell M, Mayfield R, Mbogua C, McMullen D, 
+Meisner C, Minton S, Mocherla B, Mohandas R, Montero M, Moustafa M, Nadkarni S, 
+Nakhle S, Navarro J, Neyra N, Nica R, Nicol P, Norwood P, Numrungroad V, 
+O'Donovan R, Odugbesan A, Paoli-Bruno J, Parikh S, Patel R, Peixoto A, Pergola 
+P, Perlman A, Pettis K, Pisoni R, Ponduchi M, Posada J, Prabhakar S, 
+Radhakrishnan J, Rahman M, Raina R, Rastogi A, Reisin E, Rendell M, Robertson D, 
+Rocco M, Romeu H, Rosas S, Rosenfeld J, Ross D, Rothman J, Rudolph L, Ruhullah 
+Y, Ruoff G, Ryu J, Sahani M, Sam R, Samuels G, Sanchez W, Santos V, Satko S, 
+Saxena S, Scott D, Seco G, Seek M, Serota H, Shafi T, Shahid N, Shanik M, Sharma 
+S, Sinha A, Smelser J, Smith M, Soe K, Solomon R, Soroka E, Soufer J, Spinowitz 
+B, Spry L, Suarez R, Subramanian B, Szerlip H, Tamirisa A, Thomson S, Tran TH, 
+Treger R, Trullenque G, Turk T, Umpierrez G, Urbach D, Valdes M, Valika S, Vega 
+D, Weissman P, Whaley-Connell A, Winston J, Wise J, Wynne A, Zeig S, Chu P, 
+Hoang LV, Khanh T, Nga NTP, Son PN, Tran LP.
+
+Author information:
+(1)From the Department of Medicine, University of Chicago Medicine, Chicago 
+(G.L.B.); the Richard L. Roudebush Veterans Affairs Medical Center and Indiana 
+University, Indianapolis (R.A.); the Department of Cardiology and Berlin 
+Institute of Health Center for Regenerative Therapies, German Center for 
+Cardiovascular Research Partner Site Berlin, Charité Universitätsmedizin 
+(S.D.A.), and Research and Development, Statistics and Data Insights (P.S.), and 
+Cardiology and Nephrology Clinical Development (A.J.), Bayer, Berlin, and 
+Research and Development, Preclinical Research Cardiovascular (P.K.) and 
+Clinical Development Operations (C.N.), Bayer, Wuppertal - both in Germany; the 
+Department of Medicine, University of Michigan School of Medicine, Ann Arbor 
+(B.P.); the Cardiorenal Translational Laboratory and Hypertension Unit, 
+Institute of Research i+12, Centro de Investigación Biomédica en Red, 
+Enfermedades Cardiovasculares, Hospital Universitario 12 de Octubre, and the 
+Faculty of Sport Sciences, European University of Madrid - all in Madrid 
+(L.M.R.); Steno Diabetes Center Copenhagen, Gentofte, and the Department of 
+Clinical Medicine, University of Copenhagen, Copenhagen - both in Denmark 
+(P.R.); and the National and Kapodistrian University of Athens, School of 
+Medicine, Department of Cardiology, Attikon University Hospital, Athens (G.F.).
+
+BACKGROUND: Finerenone, a nonsteroidal, selective mineralocorticoid receptor 
+antagonist, reduced albuminuria in short-term trials involving patients with 
+chronic kidney disease (CKD) and type 2 diabetes. However, its long-term effects 
+on kidney and cardiovascular outcomes are unknown.
+METHODS: In this double-blind trial, we randomly assigned 5734 patients with CKD 
+and type 2 diabetes in a 1:1 ratio to receive finerenone or placebo. Eligible 
+patients had a urinary albumin-to-creatinine ratio (with albumin measured in 
+milligrams and creatinine measured in grams) of 30 to less than 300, an 
+estimated glomerular filtration rate (eGFR) of 25 to less than 60 ml per minute 
+per 1.73 m2 of body-surface area, and diabetic retinopathy, or they had a 
+urinary albumin-to-creatinine ratio of 300 to 5000 and an eGFR of 25 to less 
+than 75 ml per minute per 1.73 m2. All the patients were treated with 
+renin-angiotensin system blockade that had been adjusted before randomization to 
+the maximum dose on the manufacturer's label that did not cause unacceptable 
+side effects. The primary composite outcome, assessed in a time-to-event 
+analysis, was kidney failure, a sustained decrease of at least 40% in the eGFR 
+from baseline, or death from renal causes. The key secondary composite outcome, 
+also assessed in a time-to-event analysis, was death from cardiovascular causes, 
+nonfatal myocardial infarction, nonfatal stroke, or hospitalization for heart 
+failure.
+RESULTS: During a median follow-up of 2.6 years, a primary outcome event 
+occurred in 504 of 2833 patients (17.8%) in the finerenone group and 600 of 2841 
+patients (21.1%) in the placebo group (hazard ratio, 0.82; 95% confidence 
+interval [CI], 0.73 to 0.93; P = 0.001). A key secondary outcome event occurred 
+in 367 patients (13.0%) and 420 patients (14.8%) in the respective groups 
+(hazard ratio, 0.86; 95% CI, 0.75 to 0.99; P = 0.03). Overall, the frequency of 
+adverse events was similar in the two groups. The incidence of 
+hyperkalemia-related discontinuation of the trial regimen was higher with 
+finerenone than with placebo (2.3% and 0.9%, respectively).
+CONCLUSIONS: In patients with CKD and type 2 diabetes, treatment with finerenone 
+resulted in lower risks of CKD progression and cardiovascular events than 
+placebo. (Funded by Bayer; FIDELIO-DKD ClinicalTrials.gov number, NCT02540993.).
+
+Copyright © 2020 Massachusetts Medical Society.
+
+DOI: 10.1056/NEJMoa2025845
+PMID: 33264825 [Indexed for MEDLINE]
+
+
+4. N Engl J Med. 2021 Dec 9;385(24):2252-2263. doi: 10.1056/NEJMoa2110956. Epub 
+2021 Aug 28.
+
+Cardiovascular Events with Finerenone in Kidney Disease and Type 2 Diabetes.
+
+Pitt B(1), Filippatos G(1), Agarwal R(1), Anker SD(1), Bakris GL(1), Rossing 
+P(1), Joseph A(1), Kolkhof P(1), Nowack C(1), Schloemer P(1), Ruilope LM(1); 
+FIGARO-DKD Investigators.
+
+Collaborators: Bakris GL, Filippatos G, Agarwal R, Anker SD, Ruilope LM, Pitt B, 
+Vallejos A, MacIsaac R, Schernthaner G, Gillard P, Canziani MEF, 
+Temelkova-Kurktschiev T, Burgess E, Tobe S, González F, Liu ZH, Cadena Bonfanti 
+AÁ, Jaramillo CF, Prazny M, Rossing P, Strand J, Marre M, Schmieder R, Wanner C, 
+Sarafidis PA, Chan J, Rosivall L, Eustace J, Grossman E, Yagil Y, Remuzzi G, 
+Koya D, Wada T, Nevarez Ruiz LA, Gansevoort R, Kooy A, Finnes T, De Leon F, 
+Gumprecht J, Teixeira E Costa F, Dreval A, Vathsala A, Amod A, Kim SG, Lee BW, 
+Santos JP, Tengmark BO, Burnier M, Lee CT, Yamwong S, Sari R, McCafferty K, 
+Mankovsky B, Adler S, Fried L, Toto R, Williams M, Khanh TQ, Anker S, August P, 
+Coats A, Diener H, Döhner W, Greenberg B, von Haehling S, Januzzi J, Jardine A, 
+Kase C, Navaneethan S, Phillips L, Ponikowski P, Sarafidis P, Srinivas T, 
+Tatlisumak T, Teerlink J, Epstein M, Maggioni A, Chertow G, DiBona G, Friede T, 
+Lopez-Sendon J, Rouleau J, West L, Christopher L, May A, King M, Beakhouse N, 
+Collamati S, Lindroth A, Hussell M, Fedorov C, You G, Alta D, Ou W, Schloemer P, 
+Tasto C, Mentenich N, Gregory M, Gerstner J, Jacobus J, Hadisusanto Y, Klein C, 
+Tuemer A, Zywno K, Lage A, Ferreira AC, Roberts L, Palombo G, Brinker M, 
+Horvat-Broecker A, Joseph A, Nowack C, Aizenberg D, Bartolacci I, Besada D, 
+Bittar J, Chahin M, Elbert A, Gelersztein E, Liberman A, Maffei L, Pérez Manghi 
+F, Sanabria H, Viñes G, Wassermann A, Abhayaratna W, Colman P, Colquhoun D, 
+Ekinci E, Ellis C, Joshua K, Mann P, Nelson C, Packham D, Pape A, Pedagogos E, 
+Regal P, Roger S, Stephenson H, Suranyi M, Topliss D, Vandeleur J, Verjans J, 
+Wittert G, Wynne KJ, Clodi M, Drexel H, Ebenbichler C, Fliesser-Görzer E, 
+Hanusch U, Ludvik B, Mayer G, Neudorfer P, Oberbauer R, Paulweber B, Prager R, 
+Prischl F, Schernthaner GH, Schönherr HR, Sourij H, Doubel P, Duyck F, Hougardy 
+JM, Scheen A, Speeckaert M, Gaal LV, Vanbelleghem H, Antunes D, Bacci M, Botelho 
+R, Brito C, Canani L, Canziani ME, Cerqueira M, Paula R, Eliaschewitz F, 
+Figueiredo CE, Forti A, Hissa M, Leite M Jr, Maia L, Noronha I, Paolino B, 
+Pecoits Filho R, Pereira M, Portes E, Precoma D, Rea R, Riella M, Salles JE, 
+Vasconcellos E, Vencio S, Villacorta A, Boshnyashka R, Farah G, Georgiev D, 
+Gushterova V, Klyuchkova N, Lucheva M, Manova P, Marinchev A, Minkova D, Miteva 
+M, Nonchev B, Pichmanova M, Prakova Z, Rangelov R, Rashkov R, Stanchev P, 
+Stoyanovska-Elencheva B, Tagarev Z, Temelkova-Kurktschieva T, Vasileva S, 
+Yoncheva-Mihaylova M, Carlson B, Conway J, Cournoyer S, Dumas R, El Boreky F, 
+Fikry S, Goluch R, Hamet P, Hart R, Henein S, Kelly A, Leiter L, Liutkus J, 
+Madore F, Martinho V, Mazza G, McFarlane P, O'Keefe D, Peterson S, Schwartz D, 
+Shu D, Steele A, Teitelbaum I, Tellier G, Tennankore K, Tsoukas G, Tytus R, 
+Vitou L, Walsh M, Weisnagel S, Wilderman I, Yale JF, Cobos J, Medina M, Prieto 
+Dominguez JC, Reyes E, Romero C, Saavedra V, Varleta P, Bu R, Cai H, Chen N, 
+Chen Q, Chen D, Cheng J, Dong J, Dong Y, Du Y, Fang Y, Guan T, Guo W, Hao C, 
+Jiang F, Jiang S, Kuang J, Lei M, Li D, Li H, Li J, Li L, Li Y, Li Y, Li Y, Li 
+Z, Liu F, Liu J, Liu Y, Liu Y, Liu Z, Liu Y, Long G, Lu G, Lu W, Lu Y, Ma J, 
+Miao H, Mo Z, Niu J, Peng A, Peng W, Shen F, Shen J, Shi B, Su Q, Sun Z, Tang S, 
+Tong N, Wang G, Wang H, Wang J, Wang L, Wang L, Wang X, Wei J, Wu C, Wu T, Xing 
+C, Xiong F, Xu M, Xu N, Xu X, Yang J, Yin A, Zeng L, Zhang H, Zhang Y, Zhang Y, 
+Zhao Z, Zheng H, Zhong L, Zhong L, Zhu D, Zhu J, Arango C, Arcos E, Aroca G, 
+Barrera S, Barreto G, Beltrán López N, Benitez D, Bermudez A, Blanco G, Botero 
+R, Cárdenas T, Coronel J, Cure C, Durán C, Figueroa W, García L, Guzmán G, 
+Hernández E, Ibarra J, Jaramillo C, Jaramillo M, Jaramillo N, Kattah W, Liévano 
+M, López M, Molina D, Rosero R, Sánchez G, Terront M, Trillos P, Trujillo F, 
+Urina M, Villegas I, Yupanqui H, Alferi D, Brada M, Bucek P, Edelsberger T, 
+Gulakova D, Hasalova Zapletalova J, Hola O, Hornova L, Houdova J, Hrmova H, 
+Karasek D, Kopecka S, Kovar R, Krcova E, Kuchar J, Kutejova V, Lubanda H, 
+Matyasek I, Mokrejsova M, Okenka L, Pumprla J, Tomanek P, Andersen U, Andries A, 
+Bech J, Faber J, Gislason G, Gram J, Hangaard J, Juhl C, Krarup T, Lauridsen T, 
+Lindhardt M, Madsbad S, Nielsen J, Østergaard T, Pacyk G, Pedersen E, 
+Pedersen-Bjergaard U, Poulsen P, Rasmussen O, Schousboe K, Thorsteinsson B, 
+Flöjt P, Honkasalo M, Humaloja K, Kananen K, Kantola I, Koistinen A, Korsoff P, 
+Lahtela J, Nieminen S, Sadeharju K, Sulosaari S, Cariou B, Chantrel F, Clavel S, 
+Fauvel JP, Gallouj K, Guerci B, Guerrot D, Klein A, Le Meur Y, Mesbah R, Monier 
+A, Moranne O, Roussel R, Serusclat P, Verges B, Zaoui P, Axthelm C, Bergmann A, 
+Birkenfeld AL, Braun H, Busch K, Contzen C, Degenhardt S, Derwahl K, Giebel T, 
+Hagenow A, Haller H, Hasslacher C, Horacek T, Jungmair W, Kloos C, Koch T, 
+Koechel A, Krüger T, Müller J, Pfützner A, Rinke A, Rose L, Rump L, Schettler V, 
+Schiefke I, Schlichthaar H, Schöll N, Schubert K, Schürholz T, Sigal H, Stemler 
+L, Strack G, Täschner H, Toursarkissian N, Tschöpe D, Ulmer A, van der Giet M, 
+Winkelmann BR, Boletis I, Dimitriadis G, Hatziagelaki E, Iatrou C, Ioannidis I, 
+Kounadi T, Makriniotou I, Papadopoulou D, Papagianni A, Passadakis P, Piaditis 
+G, Stefanidis I, Lee P, Ma R, Ip TP, Chow WS, Yeung V, Bajcsi D, Danos P, Harcsa 
+E, Kalina A, Kazup S, Keltai K, Kirschner R, Kiss J, Kovacs L, Lamboy B, 
+Literati-Nagy B, Nagy L, Noori E, Nyirati G, Petro G, Schneider K, Simon J, 
+Szocs A, Vasas S, Wudi K, Zilahi Z, Zsom M, Eustace J, Holian J, Reddan D, Ness 
+RA, Adawi F, Armaly Z, Atar S, Bashkin A, Ben Chetrit S, Chernin G, Darawsha M, 
+Efrati S, Elias M, Farber E, Glandt M, Halabi M, Harman-Boehm I, Liberty I, 
+Minuchin O, Mosenzon O, Nakhoul F, Nimer A, Schwartz D, Wainstein J, Zukermann 
+R, Ilieva AP, Giorda CB, Bonora E, Calabrò P, Maggi DC, Cimino R, David S, Emdin 
+M, Pontiroli AE, Fiaccadori E, Fiorina P, Battaglia GG, Gregorini MC, La Manna 
+G, Viviani GL, Cavalot FL, Manti R, Veronelli AM, Meregalli G, Pani A, Perico N, 
+Piatti P, Pisani A, Ponzani P, Santorelli G, Santoro D, Scanziani R, Teatini U, 
+Bevilacqua MT, Tonolo G, Trevisan R, Araki H, Bando Y, Ebisui O, Fujita N, 
+Fukasawa H, Furuya R, Hamamoto Y, Hamasaki A, Hasegawa K, Hatazaki M, Hayashi T, 
+Hayashi M, Higa N, Higashi T, Hirohata Y, Horinouchi S, Hoshi A, Imoto H, 
+Inagaki A, Inagaki M, Inaguma D, Inoue T, Ishii M, Ishiko T, Isono M, Jinnouchi 
+H, Kanai H, Kanda D, Kanehara H, Kashima M, Kataoka Y, Katayama S, Kato K, 
+Katsuki T, Kawamitsu K, Kawanami D, Kawasaki S, Kikuchi F, Kikuchi H, Kishimoto 
+R, Kobayashi K, Koide J, Komi R, Kubota M, Kuriya G, Kurose T, Kusano Y, Maeda 
+H, Matsubayashi S, Matsumoto K, Matsumura N, Matsuo Y, Matsuoka N, Miyaoka H, 
+Miyata S, Morita T, Murakami I, Murao S, Nakamura U, Nakayama M, Nakazawa J, 
+Nohara S, Nomiyama T, Noritake M, Oda Y, Ogiwara T, Ohashi H, Okamoto H, Okino 
+S, Osonoi T, Sasaki N, Sayo Y, Sekigami T, Shibasaki T, Shibata H, Shimoyama T, 
+Shinoda J, Sobajima H, Sugitatsu K, Sugiura T, Sugiyama T, Suzuki D, Suzuki M, 
+Takeda A, Tanaka A, Tanaka S, Tsunematsu I, Ueda Y, Uekihara S, Ujihara M, 
+Yajima K, Yamada D, Yamada M, Yamagata K, Yamakawa F, Yamakawa K, Yamasaki Y, 
+Yambe Y, Yanagida T, Yanai H, Yanase T, Yasuda T, Kriauciuniene D, Lasiene J, 
+Navickas A, Radzeviciene L, Urbanaviciene E, Urbonas G, Velaviciene A, Ali NM, 
+Aziz NA, Fatnoon Nik Ahmad NN, Hasnul W, Najme Khir R, Lee LY, Loh CL, Mohamad 
+M, Ratnasingam J, Tan Tong Boon A, Mohd Izani Wan Mohamed W, Alpizar Salazar M, 
+Avila Pardo S, Bastidas Adrian M, Chew Wong A, Escobedo de la Peña J, Fanghänel 
+Salmón G, García Hernández P, González J, González Gálvez G, Gutiérrez Ochoa R, 
+Lazcano Soto J, Madero Rovalo M, Méndez Machado G, Nevarez Ruiz L, Ramos López 
+G, Saldaña Mendoza A, Irizar Santana S, Sauque Reyna L, Solache Ortiz G, Valdez 
+Ortiz R, González Vilchis E, Villagordoa Mesa J, Bakker R, Barendregt J, 
+Boonstra A, Brouwer C, Krekels M, Lieverse A, Luik P, Penne L, van den Born BJ, 
+van Buren M, van Leendert R, Baker J, Crawford V, Cutfield R, Dunn P, Krebs J, 
+Nirmalaraj K, Scott R, Smuts N, Titchener J, Asprusten E, Eriksen E, Hagemeier 
+R, Høivik H, Høye K, Karlsson T, Munk PS, Risberg K, Rocke J, Selsås H, Solnør 
+L, Thorup F, Wium C, Bautista A, Catindig E, Manalo C, Mirasol R, Pamugas G, 
+Tanque M, Tirador L, Butrymowicz P, Ciechanowski K, Cieslik G, Franek E, 
+Hoffmann M, Jedynasty K, Krzykowska J, Kurnatowska I, Landa K, Madrzejewski A, 
+Madziarska K, Mazur S, Napora P, Nowicki M, Ocicka-Kozakiewicz A, Rewerska B, 
+Rusicka T, Ruxer J, Anand IS, Skokowska E, Stankiewicz A, Tiuryn-Petrulewicz A, 
+Wasilewska K, Wierusz-Wysocka B, Wnetrzak-Michalska R, Almeida E, Alves AR, 
+Ballesteros R, Barreto C, Brandao I, Carvalho R, Coelho J, Esteves C, Guia J, 
+Heitor S, Lourenco A, Matos P, Melo P, Nolasco F, Pereira A, Roque C, Rosario V, 
+Rosario F, Neves JS, Silva G, Silva A, Lobos AV, Brito-Peguero Y, Colon-Vega G, 
+Cortes-Maisonet G, Roman-Miranda A, Albota A, Bala C, Barbonta H, Caceaune E, 
+Constantin C, Dumitrescu A, Filimon A, Mindrescu N, Mistodie C, Negrisanu G, 
+Onaca A, Paveliu S, Pintilei E, Pop L, Popa A, Popescu A, Szilagyi I, Turcu L, 
+Vacaru G, Veresiu I, Vlad A, Antsiferov M, Argunova Y, Arkhipov M, Babkin A, 
+Baranov V, Barbarash O, Chernyavskaya E, Demko A, Edin A, Ermakova P, Galyavich 
+A, Gaysina L, Gordeev I, Ipatko I, Kalashnikova M, Khalimov Y, Klimontov V, 
+Kobalava Z, Kosmacheva E, Koziolova N, Kvitkova L, Levashov S, Libis R, Malykh 
+N, Malyutina S, Marasaev V, Mareev V, Martynenko V, Meray I, Mkrtumyan A, 
+Nechaeva G, Nikolaev K, Palyutin S, Petunina N, Pimenov L, Rechkova E, Rodionova 
+T, Rymar O, Sardinov R, Semenova O, Sherenkov A, Smolyarchuk E, Solovev O, 
+Strongin L, Ukhanova O, Verlan N, Villevalde S, Vorokhobina N, Yakhontov D, 
+Zakharova E, Zalevskaya A, Zanozina O, Zhdanova E, Zhukova L, Zykova T, Sum CF, 
+Bee YM, Tan RS, Babikova J, Buganova I, Dzupina A, Minarik P, Ochodnicka Z, 
+Sosovec D, Spodniakova D, Ahmed F, Bhana S, Distiller L, Joshi S, Joshi M, Lakha 
+D, Mitha E, Podgorski G, Rayner B, Sarvan M, Seeber M, Siebert H, Tayob M, 
+Trokis J, Urbach D, Jansen van Rensburg D, van Zyl L, Chung CH, Chung HS, Hwang 
+YC, Huh JH, Kang JG, Kim CS, Hyesoon K, Jin Kim J, Kim JH, Kim NH, Kim SG, Lee 
+BW, Lee WJ, Lim S, Cho YM, Yu JM, Park CY, Bouarich H, Calero F, Castro C, 
+Cereto Castro F, Cigarrán Guldris S, Cruzado Garrit J, Gómez Fernández P, 
+Fuentes Sánchez L, Galcerán J, González Albarrán O, Moya MG, Hernández J, 
+Hernández Marrero D, Ibernón M, Pascual Izuel JM, Martínez Debén F, Martins J, 
+Mediavilla J, Michán A, Piedrola Maroto G, Poch E, Polaina Rusillo M, Redón J, 
+Sánchez Juan C, Santamaría Olmo R, Segura de la Morena JJ, Seron D, Soto 
+González A, Troya M, Curiac D, Eliasson K, Frank M, Guron G, Hellberg O, 
+Hellgren M, Larnefeldt H, Lif-Tiberg C, Lindholm CJ, Löndahl M, Månflod J, 
+Nguyen H, Rein-Hedin E, Soveri I, Spaak J, Bilz S, Laimer M, Pechère-Bertschi A, 
+Rudofsky G, Schultes B, Strey C, Wuerzner G, Chang CT, Chuang LM, Hung CC, Jiang 
+JY, Lee CT, Tarng DC, Tu ST, Wu MS, Wu MJ, Deerochanawong C, Kosachunhanan N, 
+Pongchaiyakul C, Satirapoj B, Sritara P, Badak O, Cayli M, Eren N, Gul I, 
+Kocyigit I, Kumbasar A, Oguz A, Ozdogan O, Sahin I, Sari I, Tavli T, Temizhan A, 
+Tigen M, Turk U, Yenicerioglu Y, Yilmaz H, Yilmaz M, Bondarets I, Botsyurko V, 
+Chernikova V, Donets O, Fushtey I, Grachova M, Isayeva G, Kogut D, Komisarenko 
+J, Kravchun N, Larin O, Malyar K, Martynyuk L, Maslyanko V, Myshanych H, Pererva 
+L, Pertseva N, Serhiyenko O, Smirnov I, Sokolova L, Vlasenko M, Bilous R, Dang 
+C, Johnson A, Kahal H, Kalathil D, Kilvert A, Kyriakidou C, Mathew A, Mukhtar R, 
+Munsoor I, Kon SP, Poterajlo A, Rice S, Swift P, Vijayaraman A, Wong YK, 
+Abdel-Rahman E, Abreu E, Acosta I, Adams A, Ajani D, Ali S, Alicic R, 
+Al-Karadsheh A, Alla S, Allison D, Andrawis N, Arif A, Awad A, Awad A, Azizad M, 
+Bahri N, Bansal S, Barag S, Barney M, Bashir K, Bautista J, Beddhu S, Benjamin 
+S, Berenji R, Bertsch J, Bhargava A, Birriel J, Bleich D, Bornfreund J, Brar H, 
+Brian S, Brietzke S, Brinson C, Bruschetta H, Brusco O, Burgner A, Busch R, 
+Canadas R, Caramori M, Cardona J, Carpio J, Case C, Cohen S, Cosby J, Cruz H, 
+Dandillaya R, Dawoud D, Dhanireddy S, Diaz J, Din Z, Dixon B, Doshi A, Dunn F, 
+El Shahawy M, El-Shahawy M, Eppanapally S, Evans J, Fadda G, Farooq U, Fayad J, 
+Fernando R, First B, Fitz-Patrick D, Flack J, Fluck P, Fogelfeld L, Fonseca V, 
+Frias J, Galphin C, Garcia-Mayol L, Goel A, Goldstein G, Gonzalez E, 
+Gonzalez-Abreu F, Gore A, Govindaraju K, Grant D, Halpern S, Hamilton M, Hammoud 
+J, Handelsman S, Hartman I, Heigerick G, Hernandez G, Hernandez-Cassis C, 
+Herrera C, Iranmanesh A, Jackson T, Jain M, Jamerson K, Johnson K, Jones A, 
+Kayali Z, Kaye W, Khan B, Khan M, Kharait S, Kirkman S, Knight H, Koch S, Kohli 
+N, Kopyt N, Korff G, Kotzker W, Kovesdy C, Kreit C, Krishna A, Lastra G, Lee K, 
+Lemus B, Lerman S, Linfert D, Loredo J, Lovre D, Lurie A, Maddukuri G, Magno A, 
+Maletz L, Mandviwala M, Markell M, Martin E, Mayfield R, Mbogua C, McMullen D, 
+Meisner C, Meyer J, Mocherla B, Montero M, Moustafa M, Murray J, Nadkarni S, 
+Nakhle S, Navarro J, Neyra N, Nica R, Nicol P, Norwood P, Numrungroad V, 
+O'Donovan R, Odugbesan A, Oliver D, Oparil S, Paoli-Bruno J, Patel R, Patel R, 
+Peixoto A, Penabad J, Pereira I, Pergola P, Pettis K, Pisoni R, Ponduchi M, 
+Popeil L, Posada J, Quesada G, Ramanathan K, Ramos-Gonez L, Rastegar M, Rastogi 
+A, Rastogi P, Reisin E, Rendell M, Rocco M, Rondon J, Rosas S, Ross D, Rothman 
+J, Roy-Chaudhury P, Rudolph L, Ruhullah Y, Ruoff G, Ryu J, Sahani M, Samuels G, 
+Sanchez W, Saxena S, Scott D, Seco G, Serota H, Shahid N, Shanik M, Sharma S, 
+Sinha A, Smelser J, Smith M, Smith D, Soe K, Solomon R, Soroka E, Soufer J, 
+Suarez R, Subramanian B, Szerlip H, Tamirisa A, Thomson S, Torabi S, Tran TH, 
+Treger R, Trullenque G, Turk T, Umpierrez G, Valdes M, Valika S, Vega D, 
+Weissman P, Whaley-Connell A, Williamson D, Winston J, Wise J, Womack C, Yamout 
+H, Yuryev M, Zeig S, Van Hoang L, Khanh T, Le TK, Nguyen BN, Son PN, Nguyen T, 
+Nui NM, Nam TQ, Tran LP, Tran KC.
+
+Author information:
+(1)From the Department of Medicine, University of Michigan School of Medicine, 
+Ann Arbor (B.P.); National and Kapodistrian University of Athens, School of 
+Medicine, Department of Cardiology, Attikon University Hospital, Athens (G.F.); 
+the Richard L. Roudebush Veterans Affairs Medical Center and Indiana University, 
+Indianapolis (R.A.); the Department of Cardiology and Berlin Institute of Health 
+Center for Regenerative Therapies, German Center for Cardiovascular Research 
+Partner Site Berlin, Charité Universitätsmedizin (S.D.A.), and Research and 
+Development, Cardiology and Nephrology Clinical Development (A.J.) and 
+Statistics and Data Insights (P.S.), Bayer, Berlin, and Research and 
+Development, Preclinical Research Cardiovascular (P.K.) and Clinical Development 
+Operations (C.N.), Bayer, Wuppertal - all in Germany; the Department of 
+Medicine, University of Chicago Medicine, Chicago (G.L.B.); Steno Diabetes 
+Center Copenhagen, Gentofte, and the Department of Clinical Medicine, University 
+of Copenhagen, Copenhagen - both in Denmark (P.R.); and the Cardiorenal 
+Translational Laboratory and Hypertension Unit, Institute of Research i+12, 
+Centro de Investigación Biomédica en Red, Enfermedades Cardiovasculares, 
+Hospital Universitario 12 de Octubre, and the Faculty of Sport Sciences, 
+European University of Madrid - all in Madrid (L.M.R.).
+
+Comment in
+    Nat Rev Cardiol. 2021 Nov;18(11):738. doi: 10.1038/s41569-021-00621-5.
+    MMW Fortschr Med. 2021 Nov;163(Suppl 3):88. doi: 10.1007/s15006-021-0252-6.
+    Eur Heart J. 2021 Dec 14;42(47):4789-4790. doi: 10.1093/eurheartj/ehab725.
+    N Engl J Med. 2022 Apr 21;386(16):e43. doi: 10.1056/NEJMc2200202.
+    N Engl J Med. 2022 Apr 21;386(16):e43. doi: 10.1056/NEJMc2200202.
+    N Engl J Med. 2022 Apr 21;386(16):e43. doi: 10.1056/NEJMc2200202.
+
+BACKGROUND: Finerenone, a selective nonsteroidal mineralocorticoid receptor 
+antagonist, has favorable effects on cardiorenal outcomes in patients with 
+predominantly stage 3 or 4 chronic kidney disease (CKD) with severely elevated 
+albuminuria and type 2 diabetes. The use of finerenone in patients with type 2 
+diabetes and a wider range of CKD is unclear.
+METHODS: In this double-blind trial, we randomly assigned patients with CKD and 
+type 2 diabetes to receive finerenone or placebo. Eligible patients had a 
+urinary albumin-to-creatinine ratio (with albumin measured in milligrams and 
+creatinine measured in grams) of 30 to less than 300 and an estimated glomerular 
+filtration rate (eGFR) of 25 to 90 ml per minute per 1.73 m2 of body-surface 
+area (stage 2 to 4 CKD) or a urinary albumin-to-creatinine ratio of 300 to 5000 
+and an eGFR of at least 60 ml per minute per 1.73 m2 (stage 1 or 2 CKD). 
+Patients were treated with renin-angiotensin system blockade that had been 
+adjusted before randomization to the maximum dose on the manufacturer's label 
+that did not cause unacceptable side effects. The primary outcome, assessed in a 
+time-to-event analysis, was a composite of death from cardiovascular causes, 
+nonfatal myocardial infarction, nonfatal stroke, or hospitalization for heart 
+failure. The first secondary outcome was a composite of kidney failure, a 
+sustained decrease from baseline of at least 40% in the eGFR, or death from 
+renal causes. Safety was assessed as investigator-reported adverse events.
+RESULTS: A total of 7437 patients underwent randomization. Among the patients 
+included in the analysis, during a median follow-up of 3.4 years, a primary 
+outcome event occurred in 458 of 3686 patients (12.4%) in the finerenone group 
+and in 519 of 3666 (14.2%) in the placebo group (hazard ratio, 0.87; 95% 
+confidence interval [CI], 0.76 to 0.98; P = 0.03), with the benefit driven 
+primarily by a lower incidence of hospitalization for heart failure (hazard 
+ratio, 0.71; 95% CI, 0.56 to 0.90). The secondary composite outcome occurred in 
+350 patients (9.5%) in the finerenone group and in 395 (10.8%) in the placebo 
+group (hazard ratio, 0.87; 95% CI, 0.76 to 1.01). The overall frequency of 
+adverse events did not differ substantially between groups. The incidence of 
+hyperkalemia-related discontinuation of the trial regimen was higher with 
+finerenone (1.2%) than with placebo (0.4%).
+CONCLUSIONS: Among patients with type 2 diabetes and stage 2 to 4 CKD with 
+moderately elevated albuminuria or stage 1 or 2 CKD with severely elevated 
+albuminuria, finerenone therapy improved cardiovascular outcomes as compared 
+with placebo. (Funded by Bayer; FIGARO-DKD ClinicalTrials.gov number, 
+NCT02545049.).
+
+Copyright © 2021 Massachusetts Medical Society.
+
+DOI: 10.1056/NEJMoa2110956
+PMID: 34449181 [Indexed for MEDLINE]
